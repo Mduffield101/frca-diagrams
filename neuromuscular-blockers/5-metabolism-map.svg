@@ -1,0 +1,101 @@
+<svg viewBox="0 0 1200 880" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#1a2332; }
+    .title{ font-size:32px; font-weight:700; fill:#ffffff; }
+    .sub{ font-size:16px; font-weight:400; fill:#dfe7f5; }
+    .colh{ font-size:19px; font-weight:700; fill:#ffffff; }
+    .drug{ font-size:20px; font-weight:700; }
+    .chip{ font-size:13px; font-weight:700; fill:#ffffff; }
+    .r{ font-size:15.5px; font-weight:400; fill:#33424f; }
+    .rb{ font-size:15.5px; font-weight:700; }
+    .ph{ font-size:18px; font-weight:700; }
+    .pl{ font-size:15px; font-weight:400; fill:#33424f; }
+    .foot{ font-size:13px; fill:#8a97a6; }
+  </style>
+
+  <rect x="6" y="6" width="1188" height="868" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M6,24 A18,18 0 0 1 24,6 L1176,6 A18,18 0 0 1 1194,24 L1194,92 L6,92 Z" fill="#1e293b"/>
+  <text class="title" x="34" y="46">Non-depolarising relaxants: how they are cleared</text>
+  <text class="sub" x="34" y="74">Aminosteroids depend on the liver and kidney; benzylisoquinoliniums are largely organ-independent</text>
+
+  <!-- ============ LEFT COLUMN: AMINOSTEROIDS ============ -->
+  <rect x="30" y="104" width="562" height="48" rx="10" fill="#2563eb"/>
+  <text class="colh" x="50" y="135">Aminosteroids: organ-dependent</text>
+
+  <!-- Rocuronium -->
+  <rect x="30" y="164" width="562" height="150" rx="12" fill="#f7faff" stroke="#cfe0f5" stroke-width="1.6"/>
+  <text class="drug" x="50" y="200">Rocuronium</text>
+  <rect x="230" y="182" width="118" height="24" rx="12" fill="#3b82f6"/>
+  <text class="chip" x="289" y="199" text-anchor="middle">intermediate</text>
+  <text class="rb" x="50" y="234">Biliary (unchanged) &gt; 70%</text>
+  <text class="r" x="50" y="260">Renal 10 to 25%</text>
+  <text class="r" x="50" y="286">No metabolites of clinical significance</text>
+  <text class="r" x="360" y="260">Duration markedly</text>
+  <text class="r" x="360" y="286">prolonged by hepatic disease</text>
+
+  <!-- Vecuronium -->
+  <rect x="30" y="326" width="562" height="150" rx="12" fill="#f7faff" stroke="#cfe0f5" stroke-width="1.6"/>
+  <text class="drug" x="50" y="362">Vecuronium</text>
+  <rect x="230" y="344" width="118" height="24" rx="12" fill="#3b82f6"/>
+  <text class="chip" x="289" y="361" text-anchor="middle">intermediate</text>
+  <text class="rb" x="50" y="396">Biliary 30 to 40%  ·  Renal 30%</text>
+  <text class="r" x="50" y="422">3-desacetyl metabolite:</text>
+  <text class="r" x="50" y="448">80% of parent potency</text>
+  <text class="r" x="360" y="422">May prolong recovery</text>
+  <text class="r" x="360" y="448">in intensive care</text>
+
+  <!-- Pancuronium -->
+  <rect x="30" y="488" width="562" height="150" rx="12" fill="#f7faff" stroke="#cfe0f5" stroke-width="1.6"/>
+  <text class="drug" x="50" y="524">Pancuronium</text>
+  <rect x="230" y="506" width="70" height="24" rx="12" fill="#1d4ed8"/>
+  <text class="chip" x="265" y="523" text-anchor="middle">long</text>
+  <text class="rb" x="50" y="558">Renal 60 to 85%</text>
+  <text class="r" x="50" y="584">Hepatic deacetylation 15 to 20%</text>
+  <text class="r" x="50" y="610">to a 3-OH metabolite (half potency)</text>
+  <text class="r" x="360" y="584">Metabolite accumulates</text>
+  <text class="r" x="360" y="610">in renal failure</text>
+
+  <!-- ============ RIGHT COLUMN: BENZYLISOQUINOLINIUMS ============ -->
+  <rect x="608" y="104" width="562" height="48" rx="10" fill="#0f766e"/>
+  <text class="colh" x="628" y="135">Benzylisoquinoliniums: organ-independent</text>
+
+  <!-- Atracurium -->
+  <rect x="608" y="164" width="562" height="150" rx="12" fill="#f0fdfa" stroke="#a7f3d0" stroke-width="1.6"/>
+  <text class="drug" x="628" y="200">Atracurium</text>
+  <rect x="808" y="182" width="118" height="24" rx="12" fill="#14b8a6"/>
+  <text class="chip" x="867" y="199" text-anchor="middle">intermediate</text>
+  <text class="rb" x="628" y="234">Hofmann elimination 45%</text>
+  <text class="rb" x="628" y="260">Ester hydrolysis 60% (non-specific)</text>
+  <text class="r" x="628" y="286">Mixture of 10 isomers</text>
+  <text class="r" x="980" y="286" fill="#0f766e" font-weight="700">laudanosine</text>
+
+  <!-- Cisatracurium -->
+  <rect x="608" y="326" width="562" height="150" rx="12" fill="#f0fdfa" stroke="#a7f3d0" stroke-width="1.6"/>
+  <text class="drug" x="628" y="362">Cisatracurium</text>
+  <rect x="808" y="344" width="118" height="24" rx="12" fill="#14b8a6"/>
+  <text class="chip" x="867" y="361" text-anchor="middle">intermediate</text>
+  <text class="rb" x="628" y="396">Hofmann elimination 77%</text>
+  <text class="r" x="628" y="422">No ester hydrolysis</text>
+  <text class="r" x="628" y="448">1R-cis 1'R-cis isomer; 4× more potent</text>
+  <text class="r" x="980" y="422" fill="#0f766e" font-weight="700">less laudanosine</text>
+
+  <!-- Mivacurium -->
+  <rect x="608" y="488" width="562" height="150" rx="12" fill="#f0fdfa" stroke="#a7f3d0" stroke-width="1.6"/>
+  <text class="drug" x="628" y="524">Mivacurium</text>
+  <rect x="808" y="506" width="80" height="24" rx="12" fill="#0d9488"/>
+  <text class="chip" x="848" y="523" text-anchor="middle">short</text>
+  <text class="rb" x="628" y="558">Plasma butyrylcholinesterase</text>
+  <text class="r" x="628" y="584">70 to 88% of the suxamethonium rate</text>
+  <text class="r" x="628" y="610">The only NDNMBA cleared this way</text>
+
+  <!-- ============ BOTTOM PEARLS ============ -->
+  <rect x="30" y="654" width="1140" height="176" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text class="ph" x="50" y="686" fill="#334155">Key contrasts</text>
+  <line x1="50" y1="698" x2="1150" y2="698" stroke="#d8dee6" stroke-width="1.2"/>
+  <text class="pl" x="50" y="726"><tspan font-weight="700">Hofmann elimination</tspan> is spontaneous and non-enzymatic, favoured by higher pH and temperature. Because it needs no organ,</text>
+  <text class="pl" x="50" y="748">atracurium and cisatracurium are the agents of choice in hepatic or renal failure.</text>
+  <text class="pl" x="50" y="782"><tspan font-weight="700">Laudanosine</tspan> is a metabolite of atracurium and cisatracurium and a CNS stimulant that can lower the seizure threshold in</text>
+  <text class="pl" x="50" y="804">theory; cisatracurium makes less because it is four times more potent. Aminosteroid metabolites accumulate in organ failure.</text>
+
+  <text class="foot" x="34" y="858">Source: NMB (FRCA Final) Notion page, section 3: Non-depolarising blockers. Verify all figures against a primary source before exam or clinical use.</text>
+</svg>

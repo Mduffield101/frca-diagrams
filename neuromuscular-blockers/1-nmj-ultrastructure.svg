@@ -1,0 +1,134 @@
+<svg viewBox="0 0 1200 880" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#1a2332; }
+    .title{ font-size:32px; font-weight:700; fill:#ffffff; }
+    .sub{ font-size:16px; font-weight:400; fill:#cfeae5; }
+    .h{ font-size:20px; font-weight:700; fill:#0f766e; }
+    .lbl{ font-size:17px; font-weight:700; }
+    .lbls{ font-size:15px; font-weight:400; fill:#33424f; }
+    .tag{ font-size:15px; font-weight:700; fill:#1a2332; }
+    .num{ font-size:16.5px; font-weight:700; fill:#0f172a; }
+    .nlab{ font-size:15px; font-weight:400; fill:#475569; }
+    .foot{ font-size:13px; fill:#8a97a6; }
+    .lead{ stroke:#94a3b8; stroke-width:1.4; fill:none; }
+  </style>
+  <defs>
+    <marker id="dot" markerWidth="6" markerHeight="6" refX="3" refY="3"><circle cx="3" cy="3" r="2.4" fill="#94a3b8"/></marker>
+    <marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#64748b"/></marker>
+  </defs>
+
+  <rect x="6" y="6" width="1188" height="868" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M6,24 A18,18 0 0 1 24,6 L1176,6 A18,18 0 0 1 1194,24 L1194,92 L6,92 Z" fill="#0f766e"/>
+  <text class="title" x="34" y="46">The Neuromuscular Junction: ultrastructure</text>
+  <text class="sub" x="34" y="74">Cross-section of a motor nerve terminal and the motor end-plate</text>
+
+  <!-- ============ ILLUSTRATION ============ -->
+  <!-- Terminal Schwann cell cap -->
+  <rect x="118" y="150" width="556" height="330" rx="80" fill="#eef1f4" stroke="#cbd5e1" stroke-width="2"/>
+  <text class="tag" x="132" y="178" fill="#64748b">Terminal Schwann cell (cap)</text>
+
+  <!-- Nerve terminal bouton -->
+  <rect x="146" y="196" width="500" height="262" rx="86" fill="#e6f5f2" stroke="#0f766e" stroke-width="2.5"/>
+  <text class="lbl" x="176" y="228" fill="#0f766e">Nerve terminal (bouton)</text>
+
+  <!-- Mitochondria -->
+  <g>
+    <ellipse cx="228" cy="300" rx="46" ry="27" fill="#fcd9b6" stroke="#d97706" stroke-width="2"/>
+    <path d="M188,300 q12,-14 22,0 q12,14 22,0 q12,-14 22,0" fill="none" stroke="#b45309" stroke-width="1.6"/>
+    <ellipse cx="228" cy="372" rx="40" ry="23" fill="#fcd9b6" stroke="#d97706" stroke-width="2"/>
+    <path d="M196,372 q10,-12 20,0 q10,12 20,0 q10,-12 20,0" fill="none" stroke="#b45309" stroke-width="1.6"/>
+    <text class="lbls" x="182" y="418">Mitochondria (15% vol)</text>
+  </g>
+
+  <!-- Reserve pool (80%) -->
+  <g fill="#bfdbfe" stroke="#3b82f6" stroke-width="1.6">
+    <circle cx="352" cy="278" r="8"/><circle cx="374" cy="266" r="8"/><circle cx="396" cy="278" r="8"/>
+    <circle cx="418" cy="266" r="8"/><circle cx="440" cy="278" r="8"/><circle cx="362" cy="298" r="8"/>
+    <circle cx="384" cy="290" r="8"/><circle cx="408" cy="298" r="8"/><circle cx="430" cy="290" r="8"/>
+    <circle cx="452" cy="300" r="8"/><circle cx="374" cy="314" r="8"/><circle cx="418" cy="314" r="8"/>
+  </g>
+  <text class="lbls" x="470" y="284" fill="#2563eb">Reserve pool (80%)</text>
+
+  <!-- Stationary store (20%) -->
+  <g fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.6">
+    <circle cx="520" cy="360" r="8"/><circle cx="542" cy="350" r="8"/><circle cx="562" cy="362" r="8"/>
+    <circle cx="532" cy="378" r="8"/><circle cx="554" cy="378" r="8"/>
+  </g>
+  <text class="lbls" x="474" y="392" fill="#64748b">Stationary store (20%)</text>
+
+  <!-- Presynaptic membrane / active zones with N-type Ca channels + docked active-pool vesicles -->
+  <line x1="150" y1="458" x2="642" y2="458" stroke="#0f766e" stroke-width="3"/>
+  <g>
+    <!-- active zones -->
+    <rect x="252" y="450" width="18" height="18" rx="3" fill="#7c3aed"/>
+    <rect x="386" y="450" width="18" height="18" rx="3" fill="#7c3aed"/>
+    <rect x="520" y="450" width="18" height="18" rx="3" fill="#7c3aed"/>
+    <!-- docked active-pool vesicles -->
+    <circle cx="300" cy="438" r="8.5" fill="#2563eb"/><circle cx="340" cy="438" r="8.5" fill="#2563eb"/>
+    <circle cx="440" cy="438" r="8.5" fill="#2563eb"/><circle cx="478" cy="438" r="8.5" fill="#2563eb"/>
+  </g>
+  <text class="lbls" x="150" y="486" fill="#2563eb">Active pool (1%) docked at active zones</text>
+  <text class="lbls" x="470" y="486" fill="#7c3aed">N-type Ca2+ channels</text>
+
+  <!-- Synaptic cleft band -->
+  <rect x="150" y="492" width="492" height="66" fill="#fbfaf7"/>
+  <line x1="150" y1="525" x2="642" y2="525" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <g fill="#475569">
+    <circle cx="196" cy="525" r="3.5"/><circle cx="256" cy="525" r="3.5"/><circle cx="330" cy="525" r="3.5"/>
+    <circle cx="404" cy="525" r="3.5"/><circle cx="474" cy="525" r="3.5"/><circle cx="548" cy="525" r="3.5"/><circle cx="612" cy="525" r="3.5"/>
+  </g>
+  <!-- cleft measurement -->
+  <line x1="122" y1="493" x2="122" y2="557" stroke="#64748b" stroke-width="1.6" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <text class="lbls" x="150" y="512" fill="#334155">Synaptic cleft 20-70 nm</text>
+  <text class="lbls" x="360" y="546" fill="#334155">Basal lamina + AChE (2,000-3,000 /µm²)</text>
+
+  <!-- Post-junctional membrane: junctional folds -->
+  <path d="M150,560 L214,560 L222,660 L240,660 L248,560 L312,560 L320,660 L338,660 L346,560 L410,560 L418,660 L436,660 L444,560 L508,560 L516,660 L534,660 L542,560 L606,560 L614,660 L632,660 L640,660 L640,800 L150,800 Z" fill="#f1eee9" stroke="none"/>
+  <path d="M150,560 L214,560 L222,660 L240,660 L248,560 L312,560 L320,660 L338,660 L346,560 L410,560 L418,660 L436,660 L444,560 L508,560 L516,660 L534,660 L542,560 L606,560 L614,660 L632,660 L640,660" fill="none" stroke="#b45309" stroke-width="3"/>
+  <!-- nAChR on crests -->
+  <g fill="#2563eb">
+    <rect x="164" y="551" width="12" height="10" rx="2"/><rect x="188" y="551" width="12" height="10" rx="2"/>
+    <rect x="262" y="551" width="12" height="10" rx="2"/><rect x="286" y="551" width="12" height="10" rx="2"/>
+    <rect x="360" y="551" width="12" height="10" rx="2"/><rect x="384" y="551" width="12" height="10" rx="2"/>
+    <rect x="458" y="551" width="12" height="10" rx="2"/><rect x="482" y="551" width="12" height="10" rx="2"/>
+    <rect x="556" y="551" width="12" height="10" rx="2"/><rect x="580" y="551" width="12" height="10" rx="2"/>
+  </g>
+  <text class="lbls" x="150" y="694" fill="#b45309">Junctional folds increase surface area ×10</text>
+  <text class="lbls" x="150" y="716" fill="#2563eb">nAChR densely packed on crests (10,000 /µm²)</text>
+  <text class="lbl" x="150" y="750" fill="#7a6a55">Skeletal muscle fibre (myocyte)</text>
+  <text class="lbls" x="150" y="776" fill="#8a7a63">The unmyelinated nerve terminal sits in a gutter on the myocyte surface</text>
+
+  <!-- ============ KEY FIGURES PANEL ============ -->
+  <rect x="720" y="118" width="452" height="682" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text class="h" x="744" y="156">Key figures</text>
+  <line x1="744" y1="170" x2="1148" y2="170" stroke="#cbd5e1" stroke-width="1.4"/>
+
+  <g>
+    <text class="num" x="744" y="204">Synaptic cleft</text><text class="nlab" x="1148" y="204" text-anchor="end">20-70 nm</text>
+    <text class="num" x="744" y="238">AChE density</text><text class="nlab" x="1148" y="238" text-anchor="end">2,000-3,000 /µm²</text>
+    <text class="num" x="744" y="272">nAChR density (crests)</text><text class="nlab" x="1148" y="272" text-anchor="end">10,000 /µm²</text>
+    <text class="num" x="744" y="306">Junctional folds</text><text class="nlab" x="1148" y="306" text-anchor="end">×10 surface area</text>
+    <text class="num" x="744" y="340">Mitochondria</text><text class="nlab" x="1148" y="340" text-anchor="end">15% of bouton vol</text>
+    <text class="num" x="744" y="374">ACh per vesicle (quantum)</text><text class="nlab" x="1148" y="374" text-anchor="end">5,000-10,000</text>
+    <text class="num" x="744" y="408">Vesicles per impulse</text><text class="nlab" x="1148" y="408" text-anchor="end">200-300</text>
+    <text class="num" x="744" y="442">MEPP amplitude</text><text class="nlab" x="1148" y="442" text-anchor="end">~0.5 mV</text>
+    <text class="num" x="744" y="476">Resting end-plate potential</text><text class="nlab" x="1148" y="476" text-anchor="end">-90 mV</text>
+    <text class="num" x="744" y="510">Threshold potential</text><text class="nlab" x="1148" y="510" text-anchor="end">-50 mV</text>
+  </g>
+  <line x1="744" y1="532" x2="1148" y2="532" stroke="#cbd5e1" stroke-width="1.2"/>
+
+  <text class="num" x="744" y="562">Vesicle pools</text>
+  <g>
+    <circle cx="756" cy="588" r="8" fill="#2563eb"/><text class="nlab" x="774" y="594">Active pool: 1% (docked)</text>
+    <circle cx="756" cy="616" r="8" fill="#bfdbfe" stroke="#3b82f6" stroke-width="1.6"/><text class="nlab" x="774" y="622">Reserve pool: 80%</text>
+    <circle cx="756" cy="644" r="8" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.6"/><text class="nlab" x="774" y="650">Stationary store: 20%</text>
+  </g>
+  <line x1="744" y1="672" x2="1148" y2="672" stroke="#cbd5e1" stroke-width="1.2"/>
+
+  <text class="num" x="744" y="702">Adult nAChR</text>
+  <text class="nlab" x="744" y="726">Pentamer: 2α · β · δ · ε</text>
+  <text class="nlab" x="744" y="750">Fetal / denervated: ε replaced by γ</text>
+  <text class="nlab" x="744" y="774">2 ACh bind the two α subunits to open</text>
+
+  <text class="foot" x="34" y="852">Source: NMB (FRCA Final) Notion page, section 1: The neuromuscular junction. Verify all figures against a primary source before exam or clinical use.</text>
+</svg>

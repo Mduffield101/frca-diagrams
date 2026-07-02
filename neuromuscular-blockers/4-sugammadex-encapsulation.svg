@@ -1,0 +1,106 @@
+<svg viewBox="0 0 1200 820" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#1a2332; }
+    .title{ font-size:32px; font-weight:700; fill:#ffffff; }
+    .sub{ font-size:16px; font-weight:400; fill:#e9e2f7; }
+    .h{ font-size:19px; font-weight:700; fill:#6d28d9; }
+    .step{ font-size:16.5px; font-weight:700; }
+    .b{ font-size:15px; font-weight:400; fill:#33424f; }
+    .dose{ font-size:30px; font-weight:700; fill:#ffffff; }
+    .dl{ font-size:15.5px; font-weight:700; fill:#1a2332; }
+    .dn{ font-size:14.5px; font-weight:400; fill:#475569; }
+    .foot{ font-size:13px; fill:#8a97a6; }
+  </style>
+  <defs>
+    <marker id="arw" markerWidth="12" markerHeight="12" refX="8" refY="5" orient="auto"><path d="M0,0 L11,5 L0,10 z" fill="#7c3aed"/></marker>
+  </defs>
+
+  <rect x="6" y="6" width="1188" height="808" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M6,24 A18,18 0 0 1 24,6 L1176,6 A18,18 0 0 1 1194,24 L1194,92 L6,92 Z" fill="#6d28d9"/>
+  <text class="title" x="34" y="46">Sugammadex: encapsulation and depth-based dosing</text>
+  <text class="sub" x="34" y="74">A modified γ-cyclodextrin that captures aminosteroid relaxants 1:1</text>
+
+  <!-- ============ LEFT: MECHANISM ============ -->
+  <text class="h" x="40" y="132">How it works</text>
+
+  <!-- Step 1: roc on receptor -->
+  <text class="step" x="40" y="170" fill="#6d28d9">1</text>
+  <text class="b" x="64" y="170">Rocuronium is bound at the nAChR, causing block</text>
+  <!-- mini receptor + roc -->
+  <rect x="64" y="188" width="150" height="70" rx="8" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.5"/>
+  <rect x="104" y="240" width="72" height="12" rx="2" fill="#94a3b8"/>
+  <g fill="#fde68a" stroke="#b45309" stroke-width="2">
+    <circle cx="128" cy="226" r="11"/><circle cx="150" cy="226" r="11"/>
+  </g>
+  <text class="dn" x="70" y="280">rocuronium on the nAChR</text>
+
+  <!-- arrow -->
+  <line x1="230" y1="222" x2="300" y2="300" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arw)"/>
+  <text class="dn" x="236" y="250" fill="#6d28d9">captured</text>
+
+  <!-- Step 2: encapsulation (central toroid) -->
+  <text class="step" x="40" y="316" fill="#6d28d9">2</text>
+  <text class="b" x="64" y="316">Sugammadex encapsulates the steroidal rings, 1:1</text>
+
+  <!-- toroid -->
+  <circle cx="248" cy="460" r="132" fill="#99f6e4"/>
+  <circle cx="248" cy="460" r="132" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <circle cx="248" cy="460" r="60" fill="#ffffff"/>
+  <circle cx="248" cy="460" r="60" fill="none" stroke="#0f766e" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <!-- rocuronium steroidal rings nested in cavity -->
+  <g fill="#fef3c7" stroke="#b45309" stroke-width="2.5">
+    <circle cx="228" cy="464" r="21"/><circle cx="258" cy="454" r="21"/><circle cx="284" cy="466" r="19"/><circle cx="268" cy="436" r="15"/>
+  </g>
+  <text class="dn" x="248" y="616" text-anchor="middle" fill="#0f766e" font-weight="700">lipophilic core (cavity)</text>
+  <text class="b" x="404" y="440" fill="#0f766e" font-weight="700">γ-cyclodextrin toroid</text>
+  <text class="b" x="404" y="466">captures rocuronium</text>
+  <text class="b" x="404" y="492">(&gt; vecuronium), held 1:1</text>
+
+  <!-- Step 3 -->
+  <text class="step" x="40" y="640" fill="#6d28d9">3</text>
+  <text class="b" x="64" y="640">Water-soluble, inactive complex; rocuronium removed</text>
+  <text class="b" x="64" y="662">from plasma and the NMJ effect site, then excreted</text>
+  <text class="b" x="64" y="684">unchanged by the kidneys</text>
+
+  <line x1="620" y1="120" x2="620" y2="720" stroke="#e2e8f0" stroke-width="1.6"/>
+
+  <!-- ============ RIGHT: DOSING ============ -->
+  <text class="h" x="650" y="132">Depth-based dosing (titrate to measured block)</text>
+
+  <!-- Tier 2 mg/kg -->
+  <rect x="650" y="152" width="510" height="118" rx="12" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.8"/>
+  <rect x="650" y="152" width="150" height="118" rx="12" fill="#a78bfa"/>
+  <text class="dose" x="725" y="220" text-anchor="middle">2</text>
+  <text class="dn" x="725" y="246" text-anchor="middle" fill="#ffffff">mg/kg</text>
+  <text class="dl" x="820" y="196">Moderate block</text>
+  <text class="dn" x="820" y="224">Reversal at TOF count 2 or more</text>
+  <text class="dn" x="820" y="248">(reappearance of the second twitch)</text>
+
+  <!-- Tier 4 mg/kg -->
+  <rect x="650" y="286" width="510" height="118" rx="12" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.8"/>
+  <rect x="650" y="286" width="150" height="118" rx="12" fill="#7c3aed"/>
+  <text class="dose" x="725" y="354" text-anchor="middle">4</text>
+  <text class="dn" x="725" y="380" text-anchor="middle" fill="#ffffff">mg/kg</text>
+  <text class="dl" x="820" y="330">Deep block</text>
+  <text class="dn" x="820" y="358">Post-tetanic count 1 to 2</text>
+  <text class="dn" x="820" y="382">(no TOF response yet)</text>
+
+  <!-- Tier 16 mg/kg -->
+  <rect x="650" y="420" width="510" height="118" rx="12" fill="#f5f3ff" stroke="#a78bfa" stroke-width="1.8"/>
+  <rect x="650" y="420" width="150" height="118" rx="12" fill="#5b21b6"/>
+  <text class="dose" x="725" y="488" text-anchor="middle">16</text>
+  <text class="dn" x="725" y="514" text-anchor="middle" fill="#ffffff">mg/kg</text>
+  <text class="dl" x="820" y="464">Immediate rescue reversal</text>
+  <text class="dn" x="820" y="492">3 min after 1.2 mg/kg rocuronium</text>
+  <text class="dn" x="820" y="516">e.g. cannot intubate, cannot oxygenate</text>
+
+  <!-- key notes -->
+  <rect x="650" y="556" width="510" height="170" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text class="dl" x="672" y="588">Reverses any depth of block (no ceiling effect)</text>
+  <text class="dl" x="672" y="618">Restores TOFR &gt;= 0.9 within 2 to 3 min</text>
+  <text class="dl" x="672" y="648">Dose on actual body weight</text>
+  <text class="dl" x="672" y="678" fill="#b91c1c">Avoid if creatinine clearance &lt; 30 mL/min</text>
+  <text class="dl" x="672" y="708" fill="#b45309">Captures progesterone: OCP missed-pill advice, 7 days</text>
+
+  <text class="foot" x="34" y="792">Source: NMB (FRCA Final) Notion page, section 5 (Reversal), neostigmine vs sugammadex. Verify all doses against a primary source before exam or clinical use.</text>
+</svg>
