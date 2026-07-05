@@ -1,0 +1,213 @@
+<svg viewBox="0 0 1280 900" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#1a2332; }
+    .title{ font-size:32px; font-weight:700; fill:#ffffff; }
+    .sub{ font-size:16px; font-weight:400; fill:#e6eefc; }
+    .ph{ font-size:22px; font-weight:700; fill:#ffffff; }
+    .h{ font-size:18px; font-weight:700; }
+    .b{ font-size:16px; font-weight:400; fill:#33424f; }
+    .bb{ font-size:16.5px; font-weight:700; }
+    .sm{ font-size:14px; font-weight:400; fill:#5b6b7f; }
+    .xs{ font-size:12.5px; font-weight:400; fill:#5b6b7f; }
+    .axl{ font-size:15px; font-weight:700; fill:#33424f; }
+    .pan{ font-size:15.5px; font-weight:700; fill:#ffffff; }
+    .foot{ font-size:13px; fill:#8a97a6; }
+  </style>
+
+  <!-- Card + title band -->
+  <rect x="6" y="6" width="1268" height="888" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M6,24 A18,18 0 0 1 24,6 L1256,6 A18,18 0 0 1 1274,24 L1274,92 L6,92 Z" fill="#334155"/>
+  <text class="title" x="34" y="46">V/Q matching and the West zones</text>
+  <text class="sub" x="34" y="74">Gravity tilts ventilation and perfusion down the upright lung: perfusion more, so V/Q falls apex to base</text>
+
+  <!-- ============================================================ -->
+  <!-- LEFT PANEL: UPRIGHT LUNG WITH THREE WEST ZONES               -->
+  <!-- ============================================================ -->
+  <rect x="30" y="104" width="470" height="628" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.6"/>
+  <path d="M30,118 A14,14 0 0 1 44,104 L486,104 A14,14 0 0 1 500,118 L500,150 L30,150 Z" fill="#334155"/>
+  <text class="ph" x="50" y="138" style="font-size:19px">Upright lung: the three West zones</text>
+
+  <!-- Zone bands (apex at top) -->
+  <!-- Zone 1 band -->
+  <rect x="48" y="166" width="300" height="150" rx="10" fill="#fef2f2" stroke="#fecaca" stroke-width="1.6"/>
+  <!-- Zone 2 band -->
+  <rect x="48" y="322" width="300" height="150" rx="10" fill="#fffbeb" stroke="#fde68a" stroke-width="1.6"/>
+  <!-- Zone 3 band -->
+  <rect x="48" y="478" width="300" height="240" rx="10" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.6"/>
+
+  <!-- Lung schematic overlay: a soft leaf shape spanning the three bands -->
+  <path d="M300,172 Q206,180 176,320 Q152,450 172,560 Q186,632 244,636 Q300,636 300,628 Z"
+        fill="#e2e8f0" fill-opacity="0.35" stroke="#94a3b8" stroke-width="1.4"/>
+
+  <!-- Apex / base markers along the lung -->
+  <text class="xs" x="150" y="182" text-anchor="middle" font-weight="700" fill="#5b6b7f">APEX</text>
+  <text class="xs" x="150" y="628" text-anchor="middle" font-weight="700" fill="#5b6b7f">BASE</text>
+
+  <!-- Gravity / hydrostatic arrow -->
+  <line x1="70" y1="176" x2="70" y2="610" stroke="#64748b" stroke-width="2"/>
+  <path d="M70,618 l-5,-13 l10,0 z" fill="#64748b"/>
+  <text class="xs" x="88" y="392" fill="#5b6b7f" transform="rotate(90 88 392)" text-anchor="middle">gravity: 30 cm H2O (22 mmHg) apex to base</text>
+
+  <!-- ZONE 1 -->
+  <circle cx="70" cy="200" r="11" fill="#dc2626"/>
+  <text x="70" y="205" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text>
+  <text class="bb" x="200" y="196" fill="#b91c1c">Zone 1</text>
+  <text class="xs" x="200" y="214" fill="#b91c1c" font-weight="700">Alveolar dead space</text>
+  <text class="bb" x="200" y="238" fill="#334155" style="font-size:17px">PA &gt; Pa &gt; Pv</text>
+  <text class="xs" x="200" y="260">Alveolar P collapses the capillary:</text>
+  <text class="xs" x="200" y="278">no flow, ventilation wasted. V/Q = infinity.</text>
+  <text class="xs" x="200" y="296">Rare in health; seen at altitude,</text>
+  <text class="xs" x="200" y="310">positive-pressure ventilation, extreme apex.</text>
+
+  <!-- ZONE 2 -->
+  <circle cx="70" cy="356" r="11" fill="#d97706"/>
+  <text x="70" y="361" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text>
+  <text class="bb" x="200" y="352" fill="#a16207">Zone 2</text>
+  <text class="xs" x="200" y="370" fill="#a16207" font-weight="700">Starling resistor (waterfall)</text>
+  <text class="bb" x="200" y="394" fill="#334155" style="font-size:17px">Pa &gt; PA &gt; Pv</text>
+  <text class="xs" x="200" y="416">Flow set by (Pa - PA), not (Pa - Pv):</text>
+  <text class="xs" x="200" y="434">alveolar P acts as a waterfall gate.</text>
+  <text class="xs" x="200" y="452">Capillaries open and close intermittently;</text>
+  <text class="xs" x="200" y="466">flow insensitive to venous pressure.</text>
+
+  <!-- ZONE 3 -->
+  <circle cx="70" cy="512" r="11" fill="#16a34a"/>
+  <text x="70" y="517" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text>
+  <text class="bb" x="200" y="508" fill="#166534">Zone 3</text>
+  <text class="xs" x="200" y="526" fill="#166534" font-weight="700">Continuous flow</text>
+  <text class="bb" x="200" y="550" fill="#334155" style="font-size:17px">Pa &gt; Pv &gt; PA</text>
+  <text class="xs" x="200" y="572">Capillaries open throughout the cycle;</text>
+  <text class="xs" x="200" y="590">flow set by (Pa - Pv).</text>
+  <text class="xs" x="200" y="608">Predominant zone in the healthy</text>
+  <text class="xs" x="200" y="622">upright lung (lower two-thirds).</text>
+
+  <!-- Zone 4 footnote -->
+  <line x1="66" y1="652" x2="482" y2="652" stroke="#dbe7f8" stroke-width="1.4"/>
+  <text class="xs" x="66" y="676" fill="#5b6b7f" font-weight="700">Zone 4 (extreme base / supine): Pv &gt; Pa &gt; PA</text>
+  <text class="xs" x="66" y="694" fill="#5b6b7f">Interstitial pressure compresses vessels, so flow falls</text>
+  <text class="xs" x="66" y="712" fill="#5b6b7f">again despite the highest hydrostatic pressure.</text>
+
+  <!-- ============================================================ -->
+  <!-- MIDDLE PANEL: V AND Q DOWN THE LUNG, V/Q FALLS               -->
+  <!-- Plot: x-axis = distance up the lung (base left -> apex right is unusual;
+       standard West plot: rib number / bottom-to-top. We plot base at left, apex at right.
+       y-axis = L/min per unit lung. -->
+  <!-- Plot box px: x 560..940 ; y 560..190 -->
+  <!-- ============================================================ -->
+  <rect x="516" y="104" width="440" height="440" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.6"/>
+  <path d="M516,118 A14,14 0 0 1 530,104 L942,104 A14,14 0 0 1 956,118 L956,150 L516,150 Z" fill="#2563eb"/>
+  <text class="ph" x="536" y="138" style="font-size:19px">Down the lung: V, Q and V/Q</text>
+
+  <!-- axes -->
+  <line x1="560" y1="500" x2="930" y2="500" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="560" y1="500" x2="560" y2="180" stroke="#94a3b8" stroke-width="2"/>
+  <text class="axl" x="745" y="530" text-anchor="middle">Base  (bottom of lung)  to  apex  (top)</text>
+  <text class="axl" x="524" y="340" text-anchor="middle" transform="rotate(-90 524 340)">Flow (L/min, relative)</text>
+  <text class="xs" x="566" y="518" text-anchor="start">base</text>
+  <text class="xs" x="924" y="518" text-anchor="end">apex</text>
+
+  <!-- Perfusion Q line: high at base (left), low at apex (right); steep -->
+  <path d="M560,220 Q680,300 800,410 T930,470" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <text class="bb" x="592" y="212" fill="#b91c1c">Perfusion (Q)</text>
+  <text class="xs" x="592" y="230" fill="#b91c1c">steepest gradient</text>
+
+  <!-- Ventilation V line: high at base, less steep than Q -->
+  <path d="M560,300 Q690,340 810,390 T930,430" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <text class="bb" x="700" y="332" fill="#1d4ed8">Ventilation (V)</text>
+
+  <!-- V/Q ratio line (dashed teal): low at base, rises to apex -->
+  <path d="M560,462 Q700,430 810,330 T930,214" fill="none" stroke="#0d9488" stroke-width="2.6" stroke-dasharray="6 5"/>
+  <text class="bb" x="838" y="238" fill="#0d9488" text-anchor="end">V/Q ratio</text>
+
+  <!-- Base / apex V/Q value callouts -->
+  <circle cx="560" cy="462" r="5" fill="#0d9488" stroke="#fff" stroke-width="1.5"/>
+  <text class="xs" x="572" y="480" fill="#0d9488" font-weight="700">V/Q ~0.63 at base</text>
+  <text class="xs" x="572" y="496" fill="#0d9488">(low V/Q, shunt-like)</text>
+  <circle cx="930" cy="214" r="5" fill="#0d9488" stroke="#fff" stroke-width="1.5"/>
+  <text class="xs" x="922" y="200" fill="#0d9488" font-weight="700" text-anchor="end">V/Q ~3.3 at apex</text>
+  <text class="xs" x="922" y="184" fill="#0d9488" text-anchor="end">(high V/Q, dead-space-like)</text>
+
+  <!-- Overall V/Q banner -->
+  <rect x="572" y="360" width="150" height="46" rx="9" fill="#ecfeff" stroke="#99f6e4" stroke-width="1.6"/>
+  <text class="bb" x="647" y="380" text-anchor="middle" fill="#0d9488">Overall V/Q = 0.8</text>
+  <text class="xs" x="647" y="398" text-anchor="middle" fill="#0d9488">VA 4 / Q 5 L/min</text>
+
+  <!-- Gas tensions strip below the plot -->
+  <rect x="516" y="556" width="440" height="176" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.6"/>
+  <path d="M516,570 A14,14 0 0 1 530,556 L942,556 A14,14 0 0 1 956,570 L956,596 L516,596 Z" fill="#0d9488"/>
+  <text class="pan" x="536" y="584">Regional gas tensions (West Fig 5.11)</text>
+  <text class="bb" x="536" y="622" fill="#b91c1c">Apex (high V/Q)</text>
+  <text class="b" x="536" y="646">PAO2 ~132 mmHg, high</text>
+  <text class="b" x="536" y="668">PACO2 low</text>
+  <text class="sm" x="536" y="692">Ventilation exceeds perfusion</text>
+  <line x1="742" y1="606" x2="742" y2="716" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text class="bb" x="758" y="622" fill="#1d4ed8">Base (low V/Q)</text>
+  <text class="b" x="758" y="646">PAO2 ~89 mmHg, low</text>
+  <text class="b" x="758" y="668">PACO2 higher</text>
+  <text class="sm" x="758" y="692">Perfusion exceeds ventilation</text>
+
+  <!-- ============================================================ -->
+  <!-- RIGHT PANEL: SHUNT vs DEAD SPACE, HPV                        -->
+  <!-- ============================================================ -->
+  <rect x="972" y="104" width="278" height="290" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+  <path d="M972,118 A14,14 0 0 1 986,104 L1236,104 A14,14 0 0 1 1250,118 L1250,150 L972,150 Z" fill="#334155"/>
+  <text class="pan" x="990" y="138">Shunt vs dead space</text>
+
+  <!-- Shunt -->
+  <rect x="988" y="164" width="246" height="98" rx="10" fill="#fff7f7" stroke="#f5cfcf" stroke-width="1.6"/>
+  <text class="bb" x="1004" y="186" fill="#b91c1c">Shunt: V/Q = 0</text>
+  <text class="xs" x="1004" y="206">Blood bypasses ventilated alveoli.</text>
+  <text class="xs" x="1004" y="224" font-weight="700">Not corrected by supplemental O2</text>
+  <text class="xs" x="1004" y="242">(bypassed blood never meets gas).</text>
+  <text class="xs" x="1004" y="258">Normal physiological shunt 2 to 5%.</text>
+
+  <!-- Dead space -->
+  <rect x="988" y="272" width="246" height="106" rx="10" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.6"/>
+  <text class="bb" x="1004" y="294" fill="#166534">Dead space: V/Q = infinity</text>
+  <text class="xs" x="1004" y="314">Ventilation with no perfusion</text>
+  <text class="xs" x="1004" y="332">(e.g. Zone 1, pulmonary embolus).</text>
+  <text class="xs" x="1004" y="350">O2 is wasted, but PaO2 can stay</text>
+  <text class="xs" x="1004" y="368">normal if other zones compensate.</text>
+
+  <!-- HPV panel -->
+  <rect x="972" y="406" width="278" height="326" rx="14" fill="#fff7ed" stroke="#fde0b8" stroke-width="1.6"/>
+  <path d="M972,420 A14,14 0 0 1 986,406 L1236,406 A14,14 0 0 1 1250,420 L1250,452 L972,452 Z" fill="#d97706"/>
+  <text class="pan" x="988" y="440" style="font-size:13.5px">Hypoxic pulmonary vasoconstriction</text>
+
+  <text class="b" x="990" y="476">Low alveolar PAO2 in a poorly</text>
+  <text class="b" x="990" y="496">ventilated region triggers local</text>
+  <text class="b" x="990" y="516">arteriolar vasoconstriction.</text>
+  <text class="b" x="990" y="544">Blood is diverted to better</text>
+  <text class="b" x="990" y="564">ventilated lung, so the V/Q ratio</text>
+  <text class="b" x="990" y="584">is normalised.</text>
+
+  <line x1="990" y1="606" x2="1232" y2="606" stroke="#fde0b8" stroke-width="1.4"/>
+  <text class="bb" x="990" y="632" fill="#a16207">O2 response separates them</text>
+  <text class="xs" x="990" y="654">Mild-moderate V/Q mismatch:</text>
+  <text class="xs" x="990" y="672" font-weight="700">responds well to O2.</text>
+  <text class="xs" x="990" y="694">Severe mismatch (V/Q toward 0)</text>
+  <text class="xs" x="990" y="712">or true shunt: responds poorly,</text>
+  <text class="xs" x="990" y="728">like a right-to-left shunt.</text>
+
+  <!-- ============================================================ -->
+  <!-- KEY FIGURES PANEL (full width bottom)                        -->
+  <!-- ============================================================ -->
+  <rect x="30" y="748" width="1220" height="118" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.6"/>
+  <path d="M30,760 A12,12 0 0 1 42,748 L1238,748 A12,12 0 0 1 1250,760 L1250,786 L30,786 Z" fill="#334155"/>
+  <text class="ph" x="48" y="776" style="font-size:17px">Key figures</text>
+  <g class="b" font-size="14.5">
+    <text x="48" y="810">Overall V/Q = 0.8 (VA 4 L/min / Q 5 L/min)</text>
+    <text x="48" y="832">Apex V/Q ~3.3 (approx 3)   ·   base V/Q ~0.63</text>
+    <text x="48" y="854">Apex to base gradient: 30 cm H2O = 22 mmHg</text>
+
+    <text x="472" y="810">MPAP ~15 mmHg (low-pressure system)</text>
+    <text x="472" y="832">Apex PAO2 ~132 mmHg   ·   base PAO2 ~89 mmHg</text>
+    <text x="472" y="854">Physiological shunt 2 to 5%</text>
+
+    <text x="880" y="810">Shunt V/Q = 0   ·   dead space V/Q = infinity</text>
+    <text x="880" y="832">Hypoxaemia: PaO2 &lt; 8 kPa (&lt;60 mmHg)</text>
+    <text x="880" y="854">Shunt not corrected by O2; HPV normalises V/Q</text>
+  </g>
+
+  <text class="foot" x="34" y="886">FRCA Final · Applied Respiratory · verify figures against a primary source</text>
+</svg>

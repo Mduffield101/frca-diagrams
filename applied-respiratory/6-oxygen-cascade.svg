@@ -1,0 +1,157 @@
+<svg viewBox="0 0 1200 860" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#1a2332; }
+    .title{ font-size:32px; font-weight:700; fill:#ffffff; }
+    .sub{ font-size:16px; font-weight:400; fill:#e6eefc; }
+    .ph{ font-size:22px; font-weight:700; fill:#ffffff; }
+    .h{ font-size:18px; font-weight:700; }
+    .b{ font-size:16px; font-weight:400; fill:#33424f; }
+    .bb{ font-size:16.5px; font-weight:700; }
+    .sm{ font-size:14px; font-weight:400; fill:#5b6b7f; }
+    .xs{ font-size:12.5px; font-weight:400; fill:#5b6b7f; }
+    .foot{ font-size:13px; fill:#8a97a6; }
+    .eq{ font-size:17px; font-weight:700; fill:#166534; }
+    .pan{ font-size:15.5px; font-weight:700; fill:#ffffff; }
+    .step{ font-size:15.5px; font-weight:700; fill:#ffffff; }
+    .val{ font-size:19px; font-weight:700; fill:#ffffff; }
+  </style>
+
+  <!-- Card -->
+  <rect x="6" y="6" width="1188" height="848" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <!-- Title band -->
+  <path d="M6,24 A18,18 0 0 1 24,6 L1176,6 A18,18 0 0 1 1194,24 L1194,92 L6,92 Z" fill="#334155"/>
+  <text class="title" x="34" y="46">The oxygen cascade</text>
+  <text class="sub" x="34" y="74">The stepwise fall in PO2 from dry atmospheric air to the mitochondrion</text>
+
+  <!-- ===================== CASCADE PANEL (LEFT) ===================== -->
+  <rect x="30" y="104" width="720" height="590" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.6"/>
+  <path d="M30,118 A14,14 0 0 1 44,104 L736,104 A14,14 0 0 1 750,118 L750,150 L30,150 Z" fill="#2563eb"/>
+  <text class="ph" x="50" y="138">PO2 falls at every step</text>
+
+  <!-- y axis: PO2 in kPa, 0 at y=650, 24 kPa at y=176 ; scale = (650-176)/24 = 19.75 px/kPa -->
+  <!-- y(kPa) = 650 - kPa*19.75 -->
+  <line x1="120" y1="176" x2="120" y2="650" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="120" y1="650" x2="726" y2="650" stroke="#94a3b8" stroke-width="2"/>
+  <!-- y ticks: 0,5,10,15,20 -->
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="114" y1="650" x2="120" y2="650"/>
+    <line x1="114" y1="551.3" x2="120" y2="551.3"/>
+    <line x1="114" y1="452.5" x2="120" y2="452.5"/>
+    <line x1="114" y1="353.8" x2="120" y2="353.8"/>
+    <line x1="114" y1="255.0" x2="120" y2="255.0"/>
+  </g>
+  <g class="xs" text-anchor="end">
+    <text x="110" y="655">0</text>
+    <text x="110" y="556">5</text>
+    <text x="110" y="457">10</text>
+    <text x="110" y="358">15</text>
+    <text x="110" y="260">20</text>
+  </g>
+  <text class="sm" x="72" y="415" text-anchor="middle" font-weight="700" transform="rotate(-90 72 415)">PO2 (kPa)</text>
+
+  <!-- Waterfall bars. Each step: bar top at its PO2 value, drop connector to next.
+       Bar geometry: x positions across 130..720 in 6 slots of width ~78, gap 20.
+       tops (y): 21.2 -> 650-418.7=231.3 ; 19.9 -> 650-393.0=257.0 ; 13.3 -> 650-262.7=387.3 ;
+                 13.0 -> 650-256.75=393.25 ; 5.3(mid of 5.3-6.3, use 5.8) -> 650-114.6=535.4 ; 3 -> 650-59.25=590.75 (use <5)  -->
+
+  <!-- Step 1: Dry atmospheric air 21.2 kPa -->
+  <rect x="132" y="231.3" width="82" height="418.7" rx="4" fill="#0d9488"/>
+  <text class="val" x="173" y="256" text-anchor="middle">21.2</text>
+  <text class="xs" x="173" y="274" text-anchor="middle" fill="#ffffff">kPa</text>
+  <text class="xs" x="173" y="640" text-anchor="middle" fill="#ffffff" font-weight="700">159 mmHg</text>
+
+  <!-- Step 2: Humidified tracheal gas 19.9 kPa -->
+  <rect x="230" y="257.0" width="82" height="393.0" rx="4" fill="#0891b2"/>
+  <text class="val" x="271" y="282" text-anchor="middle">19.9</text>
+  <text class="xs" x="271" y="300" text-anchor="middle" fill="#ffffff">kPa</text>
+  <text class="xs" x="271" y="640" text-anchor="middle" fill="#ffffff" font-weight="700">149 mmHg</text>
+
+  <!-- Step 3: Alveolar PAO2 13.3 kPa -->
+  <rect x="328" y="387.3" width="82" height="262.7" rx="4" fill="#2563eb"/>
+  <text class="val" x="369" y="412" text-anchor="middle">13.3</text>
+  <text class="xs" x="369" y="430" text-anchor="middle" fill="#ffffff">kPa</text>
+  <text class="xs" x="369" y="640" text-anchor="middle" fill="#ffffff" font-weight="700">100 mmHg</text>
+
+  <!-- Step 4: Arterial PaO2 13.0 kPa -->
+  <rect x="426" y="393.25" width="82" height="256.75" rx="4" fill="#7c3aed"/>
+  <text class="val" x="467" y="418" text-anchor="middle">13.0</text>
+  <text class="xs" x="467" y="436" text-anchor="middle" fill="#ffffff">kPa</text>
+  <text class="xs" x="467" y="640" text-anchor="middle" fill="#ffffff" font-weight="700">97.5 mmHg</text>
+
+  <!-- Step 5: Mixed venous PvO2 5.3-6.3 kPa (bar drawn to 5.3) -->
+  <rect x="524" y="535.4" width="82" height="114.6" rx="4" fill="#d97706"/>
+  <text class="val" x="565" y="560" text-anchor="middle" style="font-size:16px">5.3-6.3</text>
+  <text class="xs" x="565" y="578" text-anchor="middle" fill="#ffffff">kPa</text>
+  <text class="xs" x="565" y="640" text-anchor="middle" fill="#ffffff" font-weight="700">40-47 mmHg</text>
+
+  <!-- Step 6: Mitochondria <5 kPa (bar to 3) -->
+  <rect x="622" y="590.75" width="82" height="59.25" rx="4" fill="#dc2626"/>
+  <text class="xs" x="663" y="578" text-anchor="middle" fill="#b91c1c" font-weight="700">&lt;5 kPa</text>
+  <text class="xs" x="663" y="640" text-anchor="middle" fill="#ffffff" font-weight="700">&lt;37.5 mmHg</text>
+
+  <!-- Drop connectors (dashed) between successive bar tops -->
+  <g stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4 3">
+    <line x1="214" y1="231.3" x2="230" y2="231.3"/>
+    <line x1="312" y1="257.0" x2="328" y2="257.0"/>
+    <line x1="410" y1="387.3" x2="426" y2="387.3"/>
+    <line x1="508" y1="393.25" x2="524" y2="393.25"/>
+    <line x1="606" y1="535.4" x2="622" y2="535.4"/>
+  </g>
+  <!-- drop labels -->
+  <text class="xs" x="222" y="248" text-anchor="middle" fill="#0f766e">-1.3</text>
+  <text class="xs" x="320" y="360" text-anchor="middle" fill="#1d4ed8">-6.6</text>
+  <text class="xs" x="418" y="475" text-anchor="middle" fill="#7c3aed">A-a &lt;2</text>
+  <text class="xs" x="516" y="470" text-anchor="middle" fill="#a16207">tissue O2</text>
+
+  <!-- Step name labels beneath axis -->
+  <g class="xs" text-anchor="middle" fill="#33424f" font-weight="700">
+    <text x="173" y="672">Dry air</text>
+    <text x="271" y="672">Trachea</text>
+    <text x="369" y="672">Alveolus</text>
+    <text x="467" y="672">Artery</text>
+    <text x="565" y="672">Mixed venous</text>
+    <text x="663" y="672">Mitochondria</text>
+  </g>
+  <text class="xs" x="663" y="688" text-anchor="middle" fill="#b91c1c">Pasteur point 0.15-0.3 kPa</text>
+
+  <!-- ===================== ALVEOLAR GAS EQUATION PANEL (TOP RIGHT) ===================== -->
+  <rect x="768" y="104" width="402" height="286" rx="14" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.8"/>
+  <path d="M768,118 A14,14 0 0 1 782,104 L1156,104 A14,14 0 0 1 1170,118 L1170,150 L768,150 Z" fill="#16a34a"/>
+  <text class="pan" x="788" y="138">The alveolar gas equation</text>
+
+  <text class="eq" x="788" y="182" fill="#166534">PAO2 = FiO2(PB - PSVP) - PaCO2 / R</text>
+  <text class="sm" x="788" y="204">PB = barometric pressure ; PSVP = water vapour</text>
+  <text class="sm" x="788" y="222">pressure ; R = respiratory quotient</text>
+
+  <line x1="788" y1="238" x2="1150" y2="238" stroke="#cfe9d6" stroke-width="1.4"/>
+  <text class="bb" x="788" y="262" fill="#166534">Worked example</text>
+  <text class="b" x="788" y="288">FiO2 0.2093 ; PB 101.3 kPa ; PSVP 6.3 kPa</text>
+  <text class="b" x="788" y="312">PaCO2 5.3 kPa ; R 0.8</text>
+  <text class="b" x="788" y="340">= 0.2093 x (101.3 - 6.3) - 5.3 / 0.8</text>
+  <text class="bb" x="788" y="368" fill="#166534">= 19.9 - 6.6  =  13.3 kPa (PAO2)</text>
+
+  <!-- ===================== KEY FIGURES PANEL (BOTTOM RIGHT) ===================== -->
+  <rect x="768" y="404" width="402" height="290" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.6"/>
+  <path d="M768,418 A12,12 0 0 1 780,404 L1158,404 A12,12 0 0 1 1170,418 L1170,444 L768,444 Z" fill="#334155"/>
+  <text class="ph" x="786" y="434" style="font-size:17px">Key figures</text>
+  <g class="b" font-size="14.5">
+    <text x="786" y="466">Dry atmospheric air: 21.2 kPa / 159 mmHg</text>
+    <text x="786" y="490">Humidified trachea: 19.9 kPa / 149 mmHg</text>
+    <text x="786" y="514">Alveolar PAO2: 13.3 kPa / 100 mmHg</text>
+    <text x="786" y="538">Arterial PaO2: 13.0 kPa / 97.5 mmHg</text>
+    <text x="786" y="562">Mixed venous: 5.3-6.3 kPa / 40-47 mmHg</text>
+    <text x="786" y="586">Mitochondria: &lt;5 kPa / &lt;37.5 mmHg</text>
+    <text x="786" y="610">SVP water at 37C: 6.3 kPa / 47 mmHg</text>
+    <text x="786" y="634">A-a gradient (normal): approx 0.3 kPa (&lt;2)</text>
+    <text x="786" y="658">Physiological shunt: 2-5%</text>
+    <text x="786" y="682">Pasteur point: 0.15-0.3 kPa / 1.1-2.3 mmHg</text>
+  </g>
+
+  <!-- ===================== CLINICAL NOTE (BOTTOM STRIP) ===================== -->
+  <rect x="30" y="708" width="1140" height="96" rx="12" fill="#fff7ed" stroke="#fde0b8" stroke-width="1.6"/>
+  <text class="h" x="48" y="734" fill="#a16207">Why it matters</text>
+  <text class="b" x="48" y="760">Two big drops dominate: humidification subtracts SVP (-1.3 kPa) and the alveolar gas equation subtracts CO2 / R (-6.6 kPa). The small A-a gradient (&lt;2 kPa)</text>
+  <text class="b" x="48" y="784">reflects physiological shunt (2-5%). A disturbance at any step (altitude, hypoventilation, V/Q mismatch) can drop mitochondrial PO2 below the Pasteur point.</text>
+
+  <text class="foot" x="34" y="836">FRCA Final · Applied Respiratory · verify figures against a primary source</text>
+</svg>

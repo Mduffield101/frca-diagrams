@@ -1,0 +1,176 @@
+<svg viewBox="0 0 1200 880" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#1a2332; }
+    .title{ font-size:32px; font-weight:700; fill:#ffffff; }
+    .sub{ font-size:16px; font-weight:400; fill:#e6eefc; }
+    .ph{ font-size:22px; font-weight:700; fill:#ffffff; }
+    .h{ font-size:18px; font-weight:700; }
+    .b{ font-size:16px; font-weight:400; fill:#33424f; }
+    .bb{ font-size:16.5px; font-weight:700; }
+    .sm{ font-size:14px; font-weight:400; fill:#5b6b7f; }
+    .xs{ font-size:12.5px; font-weight:400; fill:#5b6b7f; }
+    .axl{ font-size:15px; font-weight:700; fill:#33424f; }
+    .foot{ font-size:13px; fill:#8a97a6; }
+    .pan{ font-size:15.5px; font-weight:700; fill:#ffffff; }
+    .eq{ font-size:17px; font-weight:700; fill:#166534; }
+  </style>
+
+  <!-- Card -->
+  <rect x="6" y="6" width="1188" height="868" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <!-- Title band -->
+  <path d="M6,24 A18,18 0 0 1 24,6 L1176,6 A18,18 0 0 1 1194,24 L1194,92 L6,92 Z" fill="#334155"/>
+  <text class="title" x="34" y="46">Lung compliance and the pressure-volume curve</text>
+  <text class="sub" x="34" y="74">The static sigmoid curve, hysteresis, regional compliance and the role of surfactant</text>
+
+  <!-- ============================================================ -->
+  <!-- MAIN PANEL: P-V CURVE   (panel y 104..636)                   -->
+  <!-- Plot: x = pleural pressure 0 (right px 700) to -20 (left px 120) ; x(P)=700+P*29 -->
+  <!--   -5 -> 555 ; -10 -> 410 ; -15 -> 265 ; -20 -> 120 -->
+  <!-- y = volume 0 L (bottom px 584) to 6 L (top px 178) ; y(V)=584 - V*67.67 -->
+  <!--   1L 516.3 ; 2L 448.7 ; 3L 381.0 ; 3.5L 347.2 ; 4L 313.3 ; 5L 245.7 ; 6L 178 -->
+  <!-- ============================================================ -->
+  <rect x="30" y="104" width="740" height="532" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.6"/>
+  <path d="M30,118 A14,14 0 0 1 44,104 L756,104 A14,14 0 0 1 770,118 L770,150 L30,150 Z" fill="#2563eb"/>
+  <text class="ph" x="50" y="138">Static pressure-volume curve (sigmoid + hysteresis)</text>
+
+  <!-- axes -->
+  <line x1="120" y1="584" x2="720" y2="584" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="700" y1="584" x2="700" y2="172" stroke="#94a3b8" stroke-width="2"/>
+
+  <!-- x ticks: 0,-5,-10,-15,-20 -->
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="700" y1="584" x2="700" y2="590"/>
+    <line x1="555" y1="584" x2="555" y2="590"/>
+    <line x1="410" y1="584" x2="410" y2="590"/>
+    <line x1="265" y1="584" x2="265" y2="590"/>
+    <line x1="120" y1="584" x2="120" y2="590"/>
+  </g>
+  <g class="xs" text-anchor="middle">
+    <text x="700" y="606">0</text>
+    <text x="555" y="606">-5</text>
+    <text x="410" y="606">-10</text>
+    <text x="265" y="606">-15</text>
+    <text x="120" y="606">-20</text>
+  </g>
+  <text class="axl" x="410" y="628" text-anchor="middle">Intrapleural (transpulmonary) pressure (cmH2O)</text>
+
+  <!-- y ticks: 0..6 L  y=584 - V*67.67 -->
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="694" y1="584" x2="700" y2="584"/>
+    <line x1="694" y1="516.3" x2="700" y2="516.3"/>
+    <line x1="694" y1="448.7" x2="700" y2="448.7"/>
+    <line x1="694" y1="381.0" x2="700" y2="381.0"/>
+    <line x1="694" y1="313.3" x2="700" y2="313.3"/>
+    <line x1="694" y1="245.7" x2="700" y2="245.7"/>
+    <line x1="694" y1="178" x2="700" y2="178"/>
+  </g>
+  <g class="xs" text-anchor="end">
+    <text x="688" y="589">0</text>
+    <text x="688" y="521">1</text>
+    <text x="688" y="453">2</text>
+    <text x="688" y="386">3</text>
+    <text x="688" y="318">4</text>
+    <text x="688" y="250">5</text>
+    <text x="688" y="183">6</text>
+  </g>
+  <text class="axl" x="70" y="380" text-anchor="middle" transform="rotate(-90 70 380)">Lung volume (L)</text>
+
+  <!-- steep (most compliant) band: -5 to -10 cmH2O (px 555..410) -->
+  <rect x="410" y="178" width="145" height="406" fill="#dbeafe" fill-opacity="0.45"/>
+  <text class="xs" x="482" y="196" text-anchor="middle" fill="#1d4ed8" font-weight="700">Steepest zone</text>
+  <text class="xs" x="482" y="211" text-anchor="middle" fill="#1d4ed8">-5 to -10 cmH2O</text>
+  <text class="xs" x="482" y="226" text-anchor="middle" fill="#1d4ed8">(most compliant)</text>
+
+  <!-- EXPIRATORY limb (upper: holds more volume at a given pressure) -->
+  <path d="M120,184 C170,192 210,208 255,244 C310,290 350,336 400,388 C445,435 500,505 555,540 C600,566 655,578 700,582"
+        fill="none" stroke="#0d9488" stroke-width="3"/>
+  <!-- INSPIRATORY limb (lower: needs more negative pressure for same volume) -->
+  <path d="M120,184 C165,198 200,224 240,270 C285,320 325,378 370,428 C412,472 470,538 530,562 C590,580 655,583 700,584"
+        fill="none" stroke="#2563eb" stroke-width="3"/>
+
+  <!-- limb direction arrows -->
+  <path d="M300,300 l14,4 l-2,-11 z" fill="#2563eb"/>
+  <path d="M335,300 l-14,-4 l2,11 z" fill="#0d9488"/>
+
+  <!-- limb labels -->
+  <text class="sm" x="242" y="250" fill="#0d9488" font-weight="700" text-anchor="end">Expiration</text>
+  <text class="sm" x="452" y="512" fill="#2563eb" font-weight="700">Inspiration</text>
+  <text class="bb" x="250" y="392" fill="#7c3aed" text-anchor="middle">HYSTERESIS</text>
+  <text class="xs" x="250" y="410" fill="#7c3aed" text-anchor="middle">limbs follow different paths</text>
+
+  <!-- Lower inflection point ~ -5 cmH2O on inspiratory limb -->
+  <circle cx="530" cy="562" r="6" fill="#d97706" stroke="#fff" stroke-width="1.6"/>
+  <text class="xs" x="580" y="552" fill="#a16207" font-weight="700">Lower inflection</text>
+  <text class="xs" x="580" y="568" fill="#a16207">point ~5 cmH2O</text>
+
+  <!-- FRC marker (3.5 L) -->
+  <line x1="510" y1="347" x2="700" y2="347" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+  <circle cx="500" cy="352" r="5" fill="#334155" stroke="#fff" stroke-width="1.4"/>
+  <text class="xs" x="640" y="342" fill="#5b6b7f">FRC ~3.5 L</text>
+
+  <!-- Tidal window annotation -->
+  <rect x="132" y="448" width="212" height="96" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+  <text class="xs" x="146" y="470" fill="#1d4ed8" font-weight="700">At FRC (most compliant):</text>
+  <text class="xs" x="146" y="490">VT 500 mL needs just</text>
+  <text class="xs" x="146" y="508" font-weight="700">2.5 cmH2O (500 / 200)</text>
+  <text class="xs" x="146" y="528">Tidal breathing sits in the</text>
+  <text class="xs" x="146" y="540" font-weight="700" fill="#1d4ed8">-5 to -10 cmH2O window</text>
+
+  <!-- ============================================================ -->
+  <!-- RIGHT COLUMN                                                 -->
+  <!-- ============================================================ -->
+
+  <!-- COMPLIANCE VALUES panel -->
+  <rect x="786" y="104" width="384" height="196" rx="12" fill="#eaf5ee" stroke="#bbf7d0" stroke-width="1.6"/>
+  <path d="M786,116 A12,12 0 0 1 798,104 L1158,104 A12,12 0 0 1 1170,116 L1170,142 L786,142 Z" fill="#16a34a"/>
+  <text class="pan" x="802" y="132">Compliance in series</text>
+  <text class="bb" x="802" y="168" fill="#166534">Lung: 200 mL/cmH2O</text>
+  <text class="bb" x="802" y="192" fill="#166534">Chest wall: 200 mL/cmH2O</text>
+  <text class="bb" x="802" y="222" fill="#166534">Total (respiratory): 100 mL/cmH2O</text>
+  <text class="sm" x="802" y="246">1/Ctotal = 1/Clung + 1/Cchest</text>
+  <text class="sm" x="802" y="266">Lung and chest wall act in series.</text>
+  <text class="bb" x="802" y="290" fill="#b91c1c" font-size="14.5">Dynamic compliance is always &lt; static</text>
+
+  <!-- SURFACTANT panel -->
+  <rect x="786" y="314" width="384" height="352" rx="12" fill="#fdf7ef" stroke="#fde68a" stroke-width="1.6"/>
+  <path d="M786,326 A12,12 0 0 1 798,314 L1158,314 A12,12 0 0 1 1170,326 L1170,352 L786,352 Z" fill="#d97706"/>
+  <text class="pan" x="802" y="342">Surfactant</text>
+
+  <text class="b" x="802" y="376">Produced by type II pneumocytes;</text>
+  <text class="b" x="802" y="397">mainly DPPC phospholipid + proteins</text>
+  <text class="b" x="802" y="418">(SP-A, SP-B, SP-C).</text>
+
+  <rect x="802" y="430" width="352" height="50" rx="10" fill="#eaf5ee" stroke="#bbf7d0" stroke-width="1.4"/>
+  <text class="eq" x="818" y="451">Laplace (sphere): P = 2T / r</text>
+  <text class="xs" x="818" y="471">P = pressure to keep alveolus open; T = tension; r = radius</text>
+
+  <text class="bb" x="802" y="500" fill="#a16207">Three roles</text>
+  <text class="b" x="802" y="522">1. Lowers surface tension: raises</text>
+  <text class="b" x="822" y="541">compliance, cuts work of breathing</text>
+  <text class="b" x="802" y="563">2. Stabilises small alveoli (effect is</text>
+  <text class="b" x="822" y="582">greater in small alveoli: prevents collapse)</text>
+  <text class="b" x="802" y="604">3. Prevention of fluid transudation</text>
+  <text class="b" x="822" y="623">(reduces interstitial fluid being drawn</text>
+  <text class="b" x="822" y="642">into alveoli)</text>
+
+  <!-- REGIONAL panel -->
+  <rect x="786" y="672" width="384" height="122" rx="12" fill="#f7faff" stroke="#cfe0f5" stroke-width="1.6"/>
+  <path d="M786,684 A12,12 0 0 1 798,672 L1158,672 A12,12 0 0 1 1170,684 L1170,710 L786,710 Z" fill="#334155"/>
+  <text class="pan" x="802" y="700">Regional compliance (gravity, at FRC)</text>
+  <text class="b" x="802" y="736">Apex ~ -10 cmH2O: near-max inflated, stiffer</text>
+  <text class="b" x="802" y="760">Base ~ -3 cmH2O: barely inflated, steeper curve</text>
+  <text class="sm" x="802" y="782">Base ventilates better; inspiration drops pleural P by 3</text>
+
+  <!-- KEY FIGURES panel (under main plot) -->
+  <rect x="30" y="648" width="740" height="92" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.6"/>
+  <path d="M30,660 A12,12 0 0 1 42,648 L756,648 A12,12 0 0 1 770,660 L770,686 L30,686 Z" fill="#334155"/>
+  <text class="pan" x="46" y="676">Key figures</text>
+  <g class="b" font-size="14.5">
+    <text x="46" y="708">C lung 200 · C chest 200 · C total 100 mL/cmH2O</text>
+    <text x="46" y="730">VT 500 mL at 2.5 cmH2O · pleural -5 to -10 tidal</text>
+    <text x="410" y="708">Lower inflection ~5 cmH2O (near physiological PEEP)</text>
+    <text x="410" y="730">FRC ~3.5 L · apex -10 / base -3 cmH2O · P = 2T/r</text>
+  </g>
+
+  <text class="foot" x="34" y="862">FRCA Final · Applied Respiratory · verify figures against a primary source</text>
+</svg>

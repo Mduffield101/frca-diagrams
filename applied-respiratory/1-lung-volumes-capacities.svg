@@ -1,0 +1,224 @@
+<svg viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#1a2332; }
+    .title{ font-size:32px; font-weight:700; fill:#ffffff; }
+    .sub{ font-size:16px; font-weight:400; fill:#e6eefc; }
+    .ph{ font-size:22px; font-weight:700; fill:#ffffff; }
+    .h{ font-size:18px; font-weight:700; }
+    .b{ font-size:16px; font-weight:400; fill:#33424f; }
+    .bb{ font-size:16.5px; font-weight:700; }
+    .sm{ font-size:14px; font-weight:400; fill:#5b6b7f; }
+    .xs{ font-size:12.5px; font-weight:400; fill:#5b6b7f; }
+    .axl{ font-size:15px; font-weight:700; fill:#33424f; }
+    .foot{ font-size:13px; fill:#8a97a6; }
+    .pan{ font-size:15.5px; font-weight:700; fill:#ffffff; }
+  </style>
+
+  <!-- Card -->
+  <rect x="6" y="6" width="1188" height="888" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <!-- Title band -->
+  <path d="M6,24 A18,18 0 0 1 24,6 L1176,6 A18,18 0 0 1 1194,24 L1194,92 L6,92 Z" fill="#334155"/>
+  <text class="title" x="34" y="46">Lung volumes and capacities</text>
+  <text class="sub" x="34" y="74">The spirogram: four volumes, four capacities, and why FRC is the resting balance point (Chambers values)</text>
+
+  <!-- ============================================================ -->
+  <!-- MAIN PANEL: SPIROGRAM                                        -->
+  <!-- Plot box: y 0-6000 mL over px 760..170  =>  py(mL)=760 - mL*0.098333 -->
+  <!-- x plot area 120..690 (time)                                  -->
+  <!-- ============================================================ -->
+  <rect x="30" y="104" width="740" height="774" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.6"/>
+  <path d="M30,118 A14,14 0 0 1 44,104 L756,104 A14,14 0 0 1 770,118 L770,150 L30,150 Z" fill="#2563eb"/>
+  <text class="ph" x="50" y="138">The spirogram trace</text>
+
+  <!-- axes -->
+  <line x1="120" y1="760" x2="700" y2="760" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="120" y1="760" x2="120" y2="168" stroke="#94a3b8" stroke-width="2"/>
+
+  <!-- y ticks every 1000 mL: 0..6000 -->
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="114" y1="760" x2="120" y2="760"/>
+    <line x1="114" y1="661.7" x2="120" y2="661.7"/>
+    <line x1="114" y1="563.3" x2="120" y2="563.3"/>
+    <line x1="114" y1="465" x2="120" y2="465"/>
+    <line x1="114" y1="366.7" x2="120" y2="366.7"/>
+    <line x1="114" y1="268.3" x2="120" y2="268.3"/>
+    <line x1="114" y1="170" x2="120" y2="170"/>
+  </g>
+  <g class="xs" text-anchor="end">
+    <text x="108" y="765">0</text>
+    <text x="108" y="666">1000</text>
+    <text x="108" y="568">2000</text>
+    <text x="108" y="470">3000</text>
+    <text x="108" y="371">4000</text>
+    <text x="108" y="273">5000</text>
+    <text x="108" y="175">6000</text>
+  </g>
+  <text class="axl" x="46" y="465" text-anchor="middle" transform="rotate(-90 46 465)">Volume (mL)</text>
+  <text class="axl" x="410" y="790" text-anchor="middle">Time (approx 35 s)</text>
+
+  <!-- faint horizontal threshold guides at key levels (across trace area only, x 120..560) -->
+  <g stroke-dasharray="4 4" stroke-width="1.1">
+    <line x1="120" y1="612.5" x2="560" y2="612.5" stroke="#cbd5e1"/>  <!-- 1500 RV top -->
+    <line x1="120" y1="465" x2="560" y2="465" stroke="#93c5a3"/>       <!-- 3000 FRC baseline -->
+    <line x1="120" y1="170" x2="560" y2="170" stroke="#f0a5a5"/>       <!-- 6000 TLC -->
+  </g>
+
+  <!-- RV floor shading (0 to 1500) - unreachable by spirometry -->
+  <rect x="120" y="612.5" width="440" height="147.5" fill="#fde68a" fill-opacity="0.28"/>
+  <text class="xs" x="340" y="712" text-anchor="middle" fill="#a16207" font-weight="700">Residual volume: floor, cannot be exhaled</text>
+  <text class="xs" x="340" y="730" text-anchor="middle" fill="#a16207">(not measured by spirometry)</text>
+
+  <!-- THE TRACE -->
+  <!-- Segments (py): FRC baseline 465 ; tidal top (3500) 415.8 ; TLC (6000) 170 ; RV (1500) 612.5 -->
+  <!-- 3 tidal breaths around FRC, then max inspiration to TLC, then max expiration to RV, back to tidal -->
+  <path d="M120,465
+           L145,465 L162,415.8 L184,465 L201,415.8 L223,465 L240,415.8 L262,465
+           L300,170
+           L338,465
+           L375,612.5
+           L412,465 L429,415.8 L451,465 L468,415.8 L490,465
+           L560,465"
+        fill="none" stroke="#0f172a" stroke-width="2.6" stroke-linejoin="round"/>
+
+  <!-- markers on trace -->
+  <circle cx="300" cy="170" r="4.5" fill="#dc2626" stroke="#fff" stroke-width="1.4"/>
+  <text class="xs" x="310" y="164" fill="#b91c1c" font-weight="700">Maximal inspiration = TLC (6000 mL)</text>
+  <circle cx="375" cy="612.5" r="4.5" fill="#a16207" stroke="#fff" stroke-width="1.4"/>
+  <text class="xs" x="384" y="634" fill="#a16207" font-weight="700">Maximal expiration = RV (1500 mL)</text>
+
+  <!-- FRC baseline label -->
+  <circle cx="120" cy="465" r="4" fill="#16a34a"/>
+  <text class="xs" x="128" y="457" fill="#166534" font-weight="700">FRC baseline (resting end-expiration)</text>
+
+  <!-- supine / anaesthesia note: FRC falls to ~2000 mL -->
+  <line x1="412" y1="563.3" x2="560" y2="563.3" stroke="#0d9488" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <text class="xs" x="560" y="556" text-anchor="end" fill="#0d9488" font-weight="700">FRC supine / anaesthetised approx 2000 mL</text>
+  <text class="xs" x="560" y="586" text-anchor="end" fill="#0d9488">(falls approx 1000 mL; approx 50% under GA)</text>
+
+  <!-- closing capacity dashed line rising above FRC with age -->
+  <path d="M120,505 L560,398" fill="none" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="7 4"/>
+  <text class="xs" x="128" y="498" fill="#7c3aed" font-weight="700">Closing capacity rises with age</text>
+  <text class="xs" x="560" y="392" text-anchor="end" fill="#7c3aed" font-weight="700">CC greater than FRC at 45 supine / 65 standing</text>
+
+  <!-- ============================================================ -->
+  <!-- VOLUME + CAPACITY BRACKETS  (inside plot panel, right of trace)  -->
+  <!-- VOLUMES stack at x=580 ; CAPACITIES nested at x=636/666/696/726  -->
+  <!-- ============================================================ -->
+  <!-- column headers -->
+  <text class="xs" x="574" y="200" fill="#1d4ed8" font-weight="700">VOLUMES (4)</text>
+  <text class="xs" x="666" y="200" fill="#166534" font-weight="700">CAPACITIES (4)</text>
+
+  <!-- Volume brackets (blue) at x=580 -->
+  <g stroke="#2563eb" stroke-width="2">
+    <line x1="580" y1="760" x2="580" y2="612.5"/>
+    <line x1="574" y1="760" x2="580" y2="760"/><line x1="574" y1="612.5" x2="580" y2="612.5"/>
+    <line x1="580" y1="612.5" x2="580" y2="465"/>
+    <line x1="574" y1="465" x2="580" y2="465"/>
+    <line x1="580" y1="465" x2="580" y2="415.8"/>
+    <line x1="574" y1="415.8" x2="580" y2="415.8"/>
+    <line x1="580" y1="415.8" x2="580" y2="170"/>
+    <line x1="574" y1="170" x2="580" y2="170"/>
+  </g>
+  <g class="xs" fill="#1d4ed8" font-weight="700">
+    <text x="585" y="690">RV</text><text x="585" y="706">1500</text>
+    <text x="585" y="540">ERV</text><text x="585" y="556">1500</text>
+    <text x="585" y="446">TV 500</text>
+    <text x="585" y="296">IRV</text><text x="585" y="312">2500</text>
+  </g>
+
+  <!-- Capacity brackets nested to the right -->
+  <!-- IC 3000..6000 : 465..170 at x=636 (amber) -->
+  <g stroke="#d97706" stroke-width="2">
+    <line x1="636" y1="465" x2="636" y2="170"/>
+    <line x1="630" y1="465" x2="636" y2="465"/><line x1="630" y1="170" x2="636" y2="170"/>
+  </g>
+  <g class="xs" fill="#a16207" font-weight="700">
+    <text x="641" y="312">IC</text><text x="641" y="328">3000</text>
+  </g>
+  <!-- FRC 0..3000 : 760..465 at x=636 (slate) -->
+  <g stroke="#334155" stroke-width="2">
+    <line x1="636" y1="760" x2="636" y2="465"/>
+    <line x1="630" y1="760" x2="636" y2="760"/><line x1="630" y1="465" x2="636" y2="465"/>
+  </g>
+  <g class="xs" fill="#334155" font-weight="700">
+    <text x="641" y="606">FRC</text><text x="641" y="622">3000</text>
+  </g>
+  <!-- VC 1500..6000 : 612.5..170 at x=696 (green) -->
+  <g stroke="#16a34a" stroke-width="2">
+    <line x1="696" y1="612.5" x2="696" y2="170"/>
+    <line x1="690" y1="612.5" x2="696" y2="612.5"/><line x1="690" y1="170" x2="696" y2="170"/>
+  </g>
+  <g class="xs" fill="#166534" font-weight="700">
+    <text x="701" y="390">VC</text><text x="701" y="406">4500</text>
+  </g>
+  <!-- TLC 0..6000 : 760..170 at x=756 (teal, full range) -->
+  <g stroke="#0d9488" stroke-width="2">
+    <line x1="756" y1="760" x2="756" y2="170"/>
+    <line x1="750" y1="760" x2="756" y2="760"/><line x1="750" y1="170" x2="756" y2="170"/>
+  </g>
+  <g class="xs" fill="#0d9488" font-weight="700">
+    <text x="731" y="462">TLC</text><text x="731" y="478">6000</text>
+  </g>
+
+  <!-- ============================================================ -->
+  <!-- RIGHT COLUMN PANELS                                          -->
+  <!-- ============================================================ -->
+
+  <!-- DEFINITIONS panel -->
+  <rect x="790" y="104" width="404" height="214" rx="12" fill="#f7faff" stroke="#cfe0f5" stroke-width="1.6"/>
+  <path d="M790,116 A12,12 0 0 1 802,104 L1182,104 A12,12 0 0 1 1194,116 L1194,142 L790,142 Z" fill="#2563eb"/>
+  <text class="pan" x="806" y="130">Volumes add up to capacities</text>
+  <g class="b" font-size="15">
+    <text x="806" y="166">IC = TV + IRV = 500 + 2500 = 3000 mL</text>
+    <text x="806" y="192">FRC = ERV + RV = 1500 + 1500 = 3000 mL</text>
+    <text x="806" y="218">VC = IRV + TV + ERV = 4500 mL</text>
+    <text x="806" y="244">TLC = VC + RV = 4500 + 1500 = 6000 mL</text>
+  </g>
+  <text class="sm" x="806" y="276">A volume cannot be subdivided; a capacity is</text>
+  <text class="sm" x="806" y="296">two or more volumes added together.</text>
+
+  <!-- FRC significance panel -->
+  <rect x="790" y="330" width="404" height="230" rx="12" fill="#eaf5ee" stroke="#bbf7d0" stroke-width="1.6"/>
+  <path d="M790,342 A12,12 0 0 1 802,330 L1182,330 A12,12 0 0 1 1194,342 L1194,368 L790,368 Z" fill="#16a34a"/>
+  <text class="pan" x="806" y="356">Why FRC matters (the resting point)</text>
+  <g class="b" font-size="15" fill="#166534">
+    <text x="806" y="392" font-weight="700">O2 buffer during apnoea</text>
+    <text x="806" y="416">Reservoir exploited by pre-oxygenation:</text>
+    <text x="806" y="436">3 min 100% O2, patient at 45 degrees</text>
+    <text x="806" y="466" font-weight="700">Prevents alveolar collapse (atelectasis)</text>
+    <text x="806" y="492" font-weight="700">Lowest airway resistance and best</text>
+    <text x="806" y="512" font-weight="700">compliance sit around FRC</text>
+    <text x="806" y="540">Supine / GA: FRC falls approx 1000 mL</text>
+    <text x="806" y="558">(approx 50% under GA); PEEP restores it</text>
+  </g>
+
+  <!-- Closing capacity panel -->
+  <rect x="790" y="572" width="404" height="132" rx="12" fill="#f5f0ff" stroke="#ddd0f5" stroke-width="1.6"/>
+  <path d="M790,584 A12,12 0 0 1 802,572 L1182,572 A12,12 0 0 1 1194,584 L1194,610 L790,610 Z" fill="#7c3aed"/>
+  <text class="pan" x="806" y="598">Closing capacity (CC = RV + closing volume)</text>
+  <g class="b" font-size="15" fill="#5b3a9e">
+    <text x="806" y="634">CC rises with age. When CC exceeds FRC,</text>
+    <text x="806" y="656">airways close during tidal breathing, giving</text>
+    <text x="806" y="678">V/Q mismatch and hypoxaemia. Occurs at</text>
+    <text x="806" y="698">age 45 supine / 65 standing; also in neonates.</text>
+  </g>
+
+  <!-- KEY FIGURES panel -->
+  <rect x="790" y="716" width="404" height="146" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.6"/>
+  <path d="M790,728 A12,12 0 0 1 802,716 L1182,716 A12,12 0 0 1 1194,728 L1194,754 L790,754 Z" fill="#334155"/>
+  <text class="pan" x="806" y="742">Key figures</text>
+  <g class="b" font-size="14">
+    <text x="806" y="774" font-weight="700" fill="#1d4ed8">TV 500 (7 mL/kg)</text>
+    <text x="1000" y="774" font-weight="700" fill="#1d4ed8">IRV 2500</text>
+    <text x="806" y="794" font-weight="700" fill="#1d4ed8">ERV 1500</text>
+    <text x="1000" y="794" font-weight="700" fill="#1d4ed8">RV 1500</text>
+    <text x="806" y="814" font-weight="700" fill="#166534">IC 3000</text>
+    <text x="920" y="814" font-weight="700" fill="#166534">VC 4500</text>
+    <text x="1044" y="814" font-weight="700" fill="#166534">TLC 6000</text>
+    <text x="806" y="834" font-weight="700" fill="#334155">FRC 3000</text>
+    <text x="920" y="834" fill="#5b6b7f">(approx 2000 mL supine / under GA)</text>
+  </g>
+  <text class="sm" x="806" y="854" font-size="12.5">RV, FRC, TLC: gas dilution / plethysmography / N2 washout</text>
+
+  <text class="foot" x="34" y="884">FRCA Final . Applied Respiratory . verify figures against a primary source</text>
+</svg>
