@@ -69,7 +69,7 @@
 
   <line x1="48" y1="502" x2="342" y2="502" stroke="#dbe7f8" stroke-width="1.4"/>
   <text class="bb" x="48" y="528" fill="#166534">Extraction is already near maximal</text>
-  <text class="b" x="48" y="554">O2 extraction ratio approx 60%</text>
+  <text class="b" x="48" y="554">O2 extraction ratio approx 60 to 70%</text>
   <text class="sm" x="48" y="576">(liver ~50%, kidney ~15%; heart near max)</text>
   <text class="b" x="48" y="604">So extra demand MUST be met by</text>
   <text class="bb" x="48" y="628" fill="#1d4ed8">increased coronary FLOW, not more</text>
@@ -110,7 +110,7 @@
   <!-- ===================== KEY FIGURES PANEL ===================== -->
   <rect x="610" y="686" width="560" height="112" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.8"/>
   <text class="h" x="628" y="710" fill="#334155">Key figures</text>
-  <text class="bb" x="628" y="736">O2 extraction ratio: approx 60%</text>
+  <text class="bb" x="628" y="736">O2 extraction: 60 to 70%</text>
   <text class="sm" x="628" y="755">(near maximal at rest)</text>
   <text class="bb" x="628" y="780">Myocardial VO2: up to fivefold rise</text>
   <line x1="898" y1="698" x2="898" y2="788" stroke="#e2e8f0" stroke-width="1.4"/>
