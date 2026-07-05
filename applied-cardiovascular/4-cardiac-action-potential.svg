@@ -1,0 +1,145 @@
+<svg viewBox="0 0 1280 860" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#1a2332; }
+    .title{ font-size:32px; font-weight:700; fill:#ffffff; }
+    .sub{ font-size:16px; font-weight:400; fill:#e6eefc; }
+    .ph{ font-size:22px; font-weight:700; fill:#ffffff; }
+    .h{ font-size:18px; font-weight:700; }
+    .b{ font-size:16px; font-weight:400; fill:#33424f; }
+    .bb{ font-size:16.5px; font-weight:700; }
+    .sm{ font-size:14px; font-weight:400; fill:#5b6b7f; }
+    .ax{ font-size:13px; font-weight:400; fill:#5b6b7f; }
+    .phn{ font-size:17px; font-weight:700; }
+    .ion{ font-size:13px; font-weight:400; fill:#33424f; }
+    .foot{ font-size:13px; fill:#8a97a6; }
+  </style>
+
+  <!-- Card + title band -->
+  <rect x="6" y="6" width="1268" height="848" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M6,24 A18,18 0 0 1 24,6 L1256,6 A18,18 0 0 1 1274,24 L1274,92 L6,92 Z" fill="#334155"/>
+  <text class="title" x="34" y="46">Cardiac action potentials</text>
+  <text class="sub" x="34" y="74">Fast-response ventricular myocyte vs slow-response SA node pacemaker: phases and ion currents</text>
+
+  <!-- =================== LEFT PANEL: VENTRICULAR =================== -->
+  <rect x="24" y="106" width="612" height="502" rx="14" fill="#f7faff" stroke="#cfe0f5" stroke-width="1.8"/>
+  <path d="M24,120 A14,14 0 0 1 38,106 L622,106 A14,14 0 0 1 636,120 L636,150 L24,150 Z" fill="#2563eb"/>
+  <text class="ph" x="42" y="138">VENTRICULAR MYOCYTE (fast response)</text>
+
+  <!-- Plot box: x 96..600 (time), y 176..470 (mV). mV +40 -> y176, -110 -> y470 -->
+  <!-- y = 254 - mV*1.4  (so 0mV->254, +40->198, -90->380, -110->408, +20->226, -65->345, -40->310) -->
+  <!-- gridlines / axis -->
+  <line x1="112" y1="176" x2="112" y2="470" stroke="#94a3b8" stroke-width="1.6"/>
+  <line x1="112" y1="470" x2="608" y2="470" stroke="#94a3b8" stroke-width="1.6"/>
+
+  <!-- mV ticks: +20 (y226), 0 (y254), -65 thr, -90 rmp -->
+  <line x1="107" y1="226" x2="112" y2="226" stroke="#94a3b8" stroke-width="1.4"/>
+  <text class="ax" x="102" y="230" text-anchor="end">+20</text>
+  <line x1="107" y1="254" x2="112" y2="254" stroke="#94a3b8" stroke-width="1.4"/>
+  <text class="ax" x="102" y="258" text-anchor="end">0</text>
+  <line x1="107" y1="380" x2="112" y2="380" stroke="#94a3b8" stroke-width="1.4"/>
+  <text class="ax" x="102" y="384" text-anchor="end">-90</text>
+  <text class="ax" x="70" y="180" text-anchor="middle" transform="rotate(-90 70 300)">membrane potential (mV)</text>
+
+  <!-- threshold dashed line -65mV -> y=254+65*1.4=344.5 -->
+  <line x1="112" y1="345" x2="608" y2="345" stroke="#b91c1c" stroke-width="1.3" stroke-dasharray="6 4"/>
+  <text class="sm" x="604" y="340" text-anchor="end" fill="#b91c1c">threshold ~ -65 mV</text>
+  <!-- RMP dashed -90mV y=380 -->
+  <line x1="112" y1="380" x2="608" y2="380" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3 4"/>
+
+  <!-- Absolute refractory period shading (phases 0-2, ~200 ms) -->
+  <rect x="150" y="176" width="230" height="294" fill="#fde68a" opacity="0.28"/>
+  <rect x="380" y="176" width="70" height="294" fill="#fecaca" opacity="0.30"/>
+  <text class="sm" x="265" y="192" text-anchor="middle" fill="#a16207">Absolute refractory ~200 ms</text>
+  <text class="sm" x="415" y="462" text-anchor="middle" fill="#b91c1c">relative</text>
+
+  <!-- Ventricular AP path -->
+  <!-- rest -90 (y380); phase0 up to +20 (y226) at x150; phase1 notch to +10(y240) x158; plateau ~+5(y247) 200ms x158->370; phase3 down to -90 over 50ms x370->450; flat -->
+  <path d="M112,380 L150,380 L152,226 L158,240 L170,246 L370,250 L400,270 L430,340 L450,380 L608,380"
+        fill="none" stroke="#1d4ed8" stroke-width="3.2" stroke-linejoin="round"/>
+
+  <!-- phase number badges -->
+  <circle cx="150" cy="300" r="12" fill="#1d4ed8"/><text class="phn" x="150" y="305" text-anchor="middle" fill="#fff">0</text>
+  <circle cx="176" cy="222" r="12" fill="#1d4ed8"/><text class="phn" x="176" y="227" text-anchor="middle" fill="#fff">1</text>
+  <circle cx="265" cy="232" r="12" fill="#1d4ed8"/><text class="phn" x="265" y="237" text-anchor="middle" fill="#fff">2</text>
+  <circle cx="412" cy="300" r="12" fill="#1d4ed8"/><text class="phn" x="412" y="305" text-anchor="middle" fill="#fff">3</text>
+  <circle cx="520" cy="368" r="12" fill="#1d4ed8"/><text class="phn" x="520" y="373" text-anchor="middle" fill="#fff">4</text>
+
+  <!-- plateau duration bracket -->
+  <line x1="170" y1="262" x2="370" y2="262" stroke="#64748b" stroke-width="1.1"/>
+  <text class="sm" x="270" y="278" text-anchor="middle">plateau ~200 ms</text>
+
+  <!-- Ion current annotations (below plot) -->
+  <text class="h" x="42" y="502" fill="#1d4ed8">Phases and ion currents</text>
+  <text class="ion" x="42" y="524"><tspan class="bb" fill="#1d4ed8">0</tspan>  Fast Na+ influx (upstroke to +20 mV, 1-2 ms)</text>
+  <text class="ion" x="42" y="546"><tspan class="bb" fill="#1d4ed8">1</tspan>  Transient outward K+ (Ito) + Cl- : notch</text>
+  <text class="ion" x="42" y="568"><tspan class="bb" fill="#1d4ed8">2</tspan>  L-type Ca2+ in balanced by slow delayed rectifier K+ out</text>
+  <text class="ion" x="42" y="590"><tspan class="bb" fill="#1d4ed8">3</tspan>  Delayed rectifier K+ out (IKr, IKs), ~50 ms  |  <tspan class="bb" fill="#1d4ed8">4</tspan>  Kir: stable rest -90 mV</text>
+
+  <!-- =================== RIGHT PANEL: PACEMAKER =================== -->
+  <rect x="648" y="106" width="428" height="502" rx="14" fill="#fff7f7" stroke="#f3cccc" stroke-width="1.8"/>
+  <path d="M648,120 A14,14 0 0 1 662,106 L1062,106 A14,14 0 0 1 1076,120 L1076,150 L648,150 Z" fill="#dc2626"/>
+  <text class="ph" x="664" y="138" font-size="18.5">SA NODE PACEMAKER (slow response)</text>
+
+  <!-- Plot box: x 726..1050, y 176..470. Same mapping y=254-mV*1.4 -->
+  <line x1="726" y1="176" x2="726" y2="470" stroke="#94a3b8" stroke-width="1.6"/>
+  <line x1="726" y1="470" x2="1052" y2="470" stroke="#94a3b8" stroke-width="1.6"/>
+  <line x1="721" y1="226" x2="726" y2="226" stroke="#94a3b8" stroke-width="1.4"/>
+  <text class="ax" x="716" y="230" text-anchor="end">+20</text>
+  <line x1="721" y1="254" x2="726" y2="254" stroke="#94a3b8" stroke-width="1.4"/>
+  <text class="ax" x="716" y="258" text-anchor="end">0</text>
+  <!-- -40 thr y=310 ; -50 y=324 ; -60 MDP y=338 -->
+  <line x1="721" y1="310" x2="726" y2="310" stroke="#94a3b8" stroke-width="1.4"/>
+  <text class="ax" x="716" y="314" text-anchor="end">-40</text>
+  <line x1="721" y1="338" x2="726" y2="338" stroke="#94a3b8" stroke-width="1.4"/>
+  <text class="ax" x="716" y="342" text-anchor="end">-60</text>
+
+  <!-- threshold dashed -40mV y310 -->
+  <line x1="726" y1="310" x2="1052" y2="310" stroke="#b91c1c" stroke-width="1.3" stroke-dasharray="6 4"/>
+  <text class="sm" x="1048" y="305" text-anchor="end" fill="#b91c1c">threshold ~ -40 mV</text>
+  <!-- MDP dashed -60 y338 -->
+  <line x1="726" y1="338" x2="1052" y2="338" stroke="#64748b" stroke-width="1.1" stroke-dasharray="3 4"/>
+  <text class="sm" x="1048" y="356" text-anchor="end" fill="#64748b">MDP ~ -60 mV</text>
+
+  <!-- Pacemaker path: unstable phase4 slope from -60(y338) up to -40 thr(y310), then phase0 slow Ca upstroke to +20(y226), phase3 repol back to -60, repeat -->
+  <path d="M740,338 Q790,326 830,310 Q855,300 878,270 L905,226 Q925,240 945,290 L965,338 Q995,325 1015,310 Q1030,300 1045,270"
+        fill="none" stroke="#dc2626" stroke-width="3.2" stroke-linejoin="round"/>
+
+  <!-- phase badges -->
+  <circle cx="785" cy="352" r="12" fill="#dc2626"/><text class="phn" x="785" y="357" text-anchor="middle" fill="#fff">4</text>
+  <circle cx="900" cy="262" r="12" fill="#dc2626"/><text class="phn" x="900" y="267" text-anchor="middle" fill="#fff">0</text>
+  <circle cx="948" cy="330" r="12" fill="#dc2626"/><text class="phn" x="948" y="335" text-anchor="middle" fill="#fff">3</text>
+
+  <!-- slope arrow / no plateau call-out -->
+  <text class="sm" x="820" y="378" text-anchor="middle" fill="#a16207">spontaneous phase 4 depolarisation</text>
+  <text class="sm" x="960" y="212" text-anchor="middle" fill="#b91c1c">no plateau</text>
+
+  <!-- Ion annotations -->
+  <text class="h" x="666" y="502" fill="#dc2626">Phases and ion currents</text>
+  <text class="ion" x="666" y="524"><tspan class="bb" fill="#dc2626">4</tspan>  If (HCN, Na+ &gt; K+) from ~-60 mV;</text>
+  <text class="ion" x="690" y="546">T-type Ca2+ activates ~-50 mV : automaticity</text>
+  <text class="ion" x="666" y="570"><tspan class="bb" fill="#dc2626">0</tspan>  Slow Ca2+-driven upstroke (T- then L-type)</text>
+  <text class="ion" x="666" y="592"><tspan class="bb" fill="#dc2626">3</tspan>  Voltage-gated K+ (IKr, IKs) out : repolarise to MDP</text>
+
+  <!-- =================== KEY FIGURES PANEL =================== -->
+  <rect x="24" y="624" width="612" height="196" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.8"/>
+  <path d="M24,638 A14,14 0 0 1 38,624 L622,624 A14,14 0 0 1 636,638 L636,668 L24,668 Z" fill="#334155"/>
+  <text class="ph" x="42" y="656">Key figures</text>
+  <text class="bb" x="42" y="692" fill="#1d4ed8">Ventricular</text>
+  <text class="b" x="42" y="714">RMP -90 mV  ·  threshold ~-65 mV  ·  peak +20 mV</text>
+  <text class="b" x="42" y="736">Plateau ~0 mV, ~200 ms  ·  phase 3 ~50 ms</text>
+  <text class="b" x="42" y="758">Phases 0+1 = 1-2 ms  ·  ARP 200 ms</text>
+  <text class="b" x="42" y="780">Total AP ~250 ms at 75 bpm; ~150 ms at 200 bpm</text>
+  <text class="b" x="42" y="802">Ito notch ~+10 mV  ·  ECG: QRS=0/1, ST=2, T=3</text>
+
+  <rect x="648" y="624" width="428" height="196" rx="14" fill="#fff7f7" stroke="#f3cccc" stroke-width="1.8"/>
+  <path d="M648,638 A14,14 0 0 1 662,624 L1062,624 A14,14 0 0 1 1076,638 L1076,668 L648,668 Z" fill="#dc2626"/>
+  <text class="ph" x="666" y="656">Key figures (SA node)</text>
+  <text class="b" x="666" y="692">MDP ~-60 mV  ·  threshold ~-40 mV  ·  peak +20 mV</text>
+  <text class="b" x="666" y="714">HCN (If) activates ~-60 mV</text>
+  <text class="b" x="666" y="736">T-type Ca2+ activates ~-50 mV</text>
+  <text class="b" x="666" y="758">No plateau (diagnostic feature)</text>
+  <text class="b" x="666" y="780">Intrinsic rate 90-120 bpm</text>
+  <text class="b" x="666" y="802">Resting HR with vagal tone 60-80 bpm</text>
+
+  <text class="foot" x="34" y="842">FRCA Final · Applied Cardiovascular · verify figures against a primary source</text>
+</svg>

@@ -1,0 +1,124 @@
+<svg viewBox="0 0 1200 860" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#1a2332; }
+    .title{ font-size:32px; font-weight:700; fill:#ffffff; }
+    .sub{ font-size:16px; font-weight:400; fill:#e6eefc; }
+    .ph{ font-size:22px; font-weight:700; fill:#ffffff; }
+    .h{ font-size:18px; font-weight:700; }
+    .b{ font-size:16px; font-weight:400; fill:#33424f; }
+    .bb{ font-size:16.5px; font-weight:700; }
+    .sm{ font-size:14px; font-weight:400; fill:#5b6b7f; }
+    .foot{ font-size:13px; fill:#8a97a6; }
+    .eq{ font-size:17px; font-weight:700; fill:#166534; }
+    .pan{ font-size:15.5px; font-weight:700; fill:#ffffff; }
+  </style>
+
+  <!-- Card -->
+  <rect x="6" y="6" width="1188" height="848" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <!-- Title band -->
+  <path d="M6,24 A18,18 0 0 1 24,6 L1176,6 A18,18 0 0 1 1194,24 L1194,92 L6,92 Z" fill="#334155"/>
+  <text class="title" x="34" y="46">Myocardial oxygen supply and demand</text>
+  <text class="sub" x="34" y="74">A balance: ischaemia results when demand outstrips a flow-limited supply</text>
+
+  <!-- ===================== BALANCE SCHEMATIC ===================== -->
+  <!-- Fulcrum + beam: beam tilted so DEMAND (right) is down, SUPPLY (left) up = ischaemia -->
+  <!-- Central pillar -->
+  <rect x="588" y="360" width="24" height="150" rx="4" fill="#94a3b8"/>
+  <polygon points="600,150 640,510 560,510" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1.5"/>
+  <!-- Pivot -->
+  <circle cx="600" cy="176" r="12" fill="#334155"/>
+  <!-- Tilted beam (demand side lower) -->
+  <g transform="rotate(7 600 176)">
+    <rect x="250" y="168" width="700" height="16" rx="8" fill="#334155"/>
+    <!-- hangers -->
+    <line x1="330" y1="184" x2="330" y2="230" stroke="#64748b" stroke-width="2.5"/>
+    <line x1="870" y1="184" x2="870" y2="230" stroke="#64748b" stroke-width="2.5"/>
+  </g>
+  <!-- Pans sit level (drawn upright) -->
+  <!-- SUPPLY pan (left, higher) -->
+  <path d="M250,250 Q330,300 410,250" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <line x1="333" y1="205" x2="330" y2="252" stroke="#64748b" stroke-width="2.5"/>
+  <!-- DEMAND pan (right, lower) -->
+  <path d="M790,320 Q870,370 950,320" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <line x1="866" y1="247" x2="870" y2="322" stroke="#64748b" stroke-width="2.5"/>
+
+  <!-- Balance labels -->
+  <rect x="286" y="120" width="96" height="30" rx="8" fill="#dbeafe"/>
+  <text class="bb" x="334" y="141" text-anchor="middle" fill="#1d4ed8">SUPPLY</text>
+  <rect x="820" y="120" width="100" height="30" rx="8" fill="#fecaca"/>
+  <text class="bb" x="870" y="141" text-anchor="middle" fill="#b91c1c">DEMAND</text>
+  <text class="sm" x="600" y="540" text-anchor="middle" fill="#b91c1c" font-weight="700">tilt toward demand = ISCHAEMIA</text>
+
+  <!-- ===================== SUPPLY PANEL ===================== -->
+  <rect x="30" y="200" width="330" height="470" rx="14" fill="#f7faff" stroke="#cfe0f5" stroke-width="1.8"/>
+  <path d="M30,214 A14,14 0 0 1 44,200 L346,200 A14,14 0 0 1 360,214 L360,244 L30,244 Z" fill="#2563eb"/>
+  <text class="pan" x="48" y="228">SUPPLY (O2 delivery)</text>
+
+  <!-- CPP equation -->
+  <rect x="46" y="258" width="298" height="70" rx="10" fill="#eaf5ee" stroke="#bbf7d0" stroke-width="1.6"/>
+  <text class="sm" x="60" y="280" fill="#166534" font-weight="700">Coronary perfusion pressure</text>
+  <text class="eq" x="60" y="304">CPP = aortic diastolic BP</text>
+  <text class="eq" x="60" y="322" fill="#166534">minus LV end-diastolic pressure</text>
+
+  <text class="bb" x="48" y="356" fill="#1d4ed8">Determinants of supply</text>
+  <text class="b" x="48" y="382">Coronary perfusion pressure (above)</text>
+  <text class="b" x="48" y="408">Diastolic time (LV fills and perfuses</text>
+  <text class="b" x="48" y="428">in diastole; falls as heart rate rises)</text>
+  <text class="b" x="48" y="454">Arterial O2 content (CaO2)</text>
+  <text class="b" x="48" y="480">Coronary patency (stenosis limits flow)</text>
+
+  <line x1="48" y1="502" x2="342" y2="502" stroke="#dbe7f8" stroke-width="1.4"/>
+  <text class="bb" x="48" y="528" fill="#166534">Extraction is already near maximal</text>
+  <text class="b" x="48" y="554">O2 extraction ratio approx 60%</text>
+  <text class="sm" x="48" y="576">(liver ~50%, kidney ~15%; heart near max)</text>
+  <text class="b" x="48" y="604">So extra demand MUST be met by</text>
+  <text class="bb" x="48" y="628" fill="#1d4ed8">increased coronary FLOW, not more</text>
+  <text class="bb" x="48" y="648" fill="#1d4ed8">extraction (via vasodilation)</text>
+
+  <!-- ===================== DEMAND PANEL ===================== -->
+  <rect x="840" y="200" width="330" height="470" rx="14" fill="#fff7f7" stroke="#f5cfcf" stroke-width="1.8"/>
+  <path d="M840,214 A14,14 0 0 1 854,200 L1156,200 A14,14 0 0 1 1170,214 L1170,244 L840,244 Z" fill="#dc2626"/>
+  <text class="pan" x="858" y="228">DEMAND (myocardial VO2)</text>
+
+  <text class="bb" x="858" y="278" fill="#b91c1c">Determinants of demand</text>
+  <text class="b" x="858" y="306">Heart rate</text>
+  <text class="b" x="858" y="332">Contractility (inotropy)</text>
+  <text class="b" x="858" y="358">Wall stress (Laplace):</text>
+  <text class="b" x="878" y="382">afterload + preload</text>
+  <text class="sm" x="858" y="406">wall stress ~ (P x r) / (2 x wall thickness)</text>
+
+  <line x1="858" y1="426" x2="1152" y2="426" stroke="#f5dede" stroke-width="1.4"/>
+  <text class="bb" x="858" y="452" fill="#b91c1c">Demand can rise steeply</text>
+  <text class="b" x="858" y="478">Myocardial VO2 can increase up to</text>
+  <text class="bb" x="858" y="502" fill="#b91c1c">fivefold during exercise</text>
+  <text class="b" x="858" y="528">Coronary vasodilation must match it,</text>
+  <text class="b" x="858" y="548">or ischaemia results (e.g. if flow is</text>
+  <text class="b" x="858" y="568">limited by stenosis)</text>
+
+  <rect x="856" y="586" width="298" height="70" rx="10" fill="#fdecc8" stroke="#fde68a" stroke-width="1.6"/>
+  <text class="sm" x="870" y="608" fill="#a16207" font-weight="700">Tachycardia is doubly harmful</text>
+  <text class="b" x="870" y="630" fill="#7c5310">Shortens diastole (less supply time)</text>
+  <text class="b" x="870" y="650" fill="#7c5310">AND raises demand at the same time</text>
+
+  <!-- ===================== SUBENDOCARDIUM NOTE ===================== -->
+  <rect x="30" y="686" width="560" height="112" rx="12" fill="#fff7ed" stroke="#fde0b8" stroke-width="1.6"/>
+  <text class="h" x="48" y="712" fill="#a16207">Subendocardium: the vulnerable zone</text>
+  <text class="b" x="48" y="738">Perfused only in diastole and compressed hardest in systole,</text>
+  <text class="b" x="48" y="760">so it is first to become ischaemic when supply falls.</text>
+  <text class="sm" x="48" y="784">Subendocardial ischaemia gives ST-depression; transmural gives ST-elevation.</text>
+
+  <!-- ===================== KEY FIGURES PANEL ===================== -->
+  <rect x="610" y="686" width="560" height="112" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.8"/>
+  <text class="h" x="628" y="710" fill="#334155">Key figures</text>
+  <text class="bb" x="628" y="736">O2 extraction ratio: approx 60%</text>
+  <text class="sm" x="628" y="755">(near maximal at rest)</text>
+  <text class="bb" x="628" y="780">Myocardial VO2: up to fivefold rise</text>
+  <line x1="898" y1="698" x2="898" y2="788" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text class="bb" x="918" y="712" fill="#b91c1c">Type 2 MI</text>
+  <text class="b" x="918" y="734">= ischaemia from a supply</text>
+  <text class="b" x="918" y="753">to demand imbalance in acute</text>
+  <text class="b" x="918" y="772">illness (sepsis, catecholamine</text>
+  <text class="b" x="918" y="791">surge, RV strain)</text>
+
+  <text class="foot" x="34" y="836">FRCA Final · Applied Cardiovascular · verify figures against a primary source</text>
+</svg>

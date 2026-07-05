@@ -1,0 +1,212 @@
+<svg viewBox="0 0 1280 900" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#1a2332; }
+    .title{ font-size:32px; font-weight:700; fill:#ffffff; }
+    .sub{ font-size:16px; font-weight:400; fill:#e6eefc; }
+    .ph{ font-size:22px; font-weight:700; fill:#ffffff; }
+    .h{ font-size:18px; font-weight:700; }
+    .b{ font-size:16px; font-weight:400; fill:#33424f; }
+    .bb{ font-size:16.5px; font-weight:700; }
+    .sm{ font-size:14px; font-weight:400; fill:#5b6b7f; }
+    .xs{ font-size:12.5px; font-weight:400; fill:#5b6b7f; }
+    .axl{ font-size:15px; font-weight:700; fill:#33424f; }
+    .foot{ font-size:13px; fill:#8a97a6; }
+  </style>
+
+  <!-- Card + title band -->
+  <rect x="6" y="6" width="1268" height="888" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M6,24 A18,18 0 0 1 24,6 L1256,6 A18,18 0 0 1 1274,24 L1274,92 L6,92 Z" fill="#334155"/>
+  <text class="title" x="34" y="46">The left ventricular pressure-volume loop</text>
+  <text class="sub" x="34" y="74">The normal loop, its four limbs and valve events, plus how it shifts with preload, afterload and contractility</text>
+
+  <!-- ============================================================ -->
+  <!-- MAIN PANEL: PV LOOP                                          -->
+  <!-- Plot box: x 40-140 mL over px 240..760 ; y 0-130 mmHg over px 700..150 -->
+  <!-- x(mL)=240 + (mL-40)*5.2   ;  y(mmHg)=700 - (mmHg)*4.2308 (130 -> 150) -->
+  <!-- EDV120 x=656.0 ; ESV50 x=292.0 ; y10=657.7 ; y80=361.5 ; y120=192.3 -->
+  <!-- ============================================================ -->
+  <rect x="30" y="104" width="812" height="774" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.6"/>
+  <path d="M30,118 A14,14 0 0 1 44,104 L828,104 A14,14 0 0 1 842,118 L842,150 L30,150 Z" fill="#2563eb"/>
+  <text class="ph" x="50" y="138">The normal LV pressure-volume loop</text>
+
+  <!-- axes -->
+  <line x1="240" y1="700" x2="770" y2="700" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="240" y1="700" x2="240" y2="150" stroke="#94a3b8" stroke-width="2"/>
+
+  <!-- x ticks: 40,60,80,100,120,140 -->
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="240" y1="700" x2="240" y2="706"/>
+    <line x1="344" y1="700" x2="344" y2="706"/>
+    <line x1="448" y1="700" x2="448" y2="706"/>
+    <line x1="552" y1="700" x2="552" y2="706"/>
+    <line x1="656" y1="700" x2="656" y2="706"/>
+    <line x1="760" y1="700" x2="760" y2="706"/>
+  </g>
+  <g class="xs" text-anchor="middle">
+    <text x="240" y="722">40</text>
+    <text x="344" y="722">60</text>
+    <text x="448" y="722">80</text>
+    <text x="552" y="722">100</text>
+    <text x="656" y="722">120</text>
+    <text x="760" y="722">140</text>
+  </g>
+  <text class="axl" x="505" y="750" text-anchor="middle">LV volume (mL)</text>
+
+  <!-- y ticks: 0,40,80,120 -->
+  <g stroke="#cbd5e1" stroke-width="1">
+    <line x1="234" y1="700" x2="240" y2="700"/>
+    <line x1="234" y1="530.8" x2="240" y2="530.8"/>
+    <line x1="234" y1="361.5" x2="240" y2="361.5"/>
+    <line x1="234" y1="192.3" x2="240" y2="192.3"/>
+  </g>
+  <g class="xs" text-anchor="end">
+    <text x="228" y="705">0</text>
+    <text x="228" y="536">40</text>
+    <text x="228" y="366">80</text>
+    <text x="228" y="197">120</text>
+  </g>
+  <text class="axl" x="150" y="430" text-anchor="middle" transform="rotate(-90 150 430)">LV pressure (mmHg)</text>
+
+  <!-- reference guide lines -->
+  <g stroke-dasharray="4 4" stroke-width="1.2">
+    <line x1="240" y1="192.3" x2="760" y2="192.3" stroke="#f0a5a5"/>   <!-- 120 systolic -->
+    <line x1="240" y1="361.5" x2="656" y2="361.5" stroke="#f2c98a"/>   <!-- 80 aortic open -->
+    <line x1="240" y1="657.7" x2="656" y2="657.7" stroke="#a9c2ef"/>   <!-- 10 LVEDP -->
+    <line x1="656" y1="700" x2="656" y2="192.3" stroke="#cbd5e1"/>     <!-- EDV 120 -->
+    <line x1="292" y1="700" x2="292" y2="192.3" stroke="#cbd5e1"/>     <!-- ESV 50 -->
+  </g>
+  <text class="xs" x="716" y="185" fill="#c0392b" text-anchor="end">120 mmHg (systolic)</text>
+  <text class="xs" x="662" y="358" fill="#a16207">80 mmHg (aortic opens)</text>
+
+  <!-- ESPVR line (contractility, Ees) through end-systolic corner (50,120) toward volume-axis intercept ~near origin volume -->
+  <line x1="270" y1="700" x2="315" y2="150" stroke="#166534" stroke-width="2.2"/>
+  <text class="sm" x="330" y="230" fill="#166534" font-weight="700">ESPVR</text>
+  <text class="xs" x="330" y="248" fill="#166534">slope = Ees = contractility</text>
+
+  <!-- EDPVR shallow exponential along the bottom -->
+  <path d="M240,690 Q470,684 600,670 T760,600" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+  <text class="sm" x="628" y="560" fill="#7c3aed" font-weight="700" text-anchor="end">EDPVR</text>
+  <text class="xs" x="628" y="578" fill="#7c3aed" text-anchor="end">passive filling (nonlinear)</text>
+
+  <!-- Stroke-work fill (loop interior) -->
+  <path d="M656,657.7 L656,361.5 L656,192.3 L292,192.3 L292,657.7 Z" fill="#dbeafe" fill-opacity="0.55"/>
+
+  <!-- THE LOOP  (clockwise) -->
+  <!-- corners: A lower-left (120mL,10) = 656,657.7 ; B upper-left (120,80)=656,361.5 -> ejection to (50,120)=292,192.3 ; C upper-right? loop drawn: filling bottom to A, isovol rise A->B'(120), ejection top B'->D(50,120), isovol fall D-> lower-right (50,10)=292,657.7, filling back to A -->
+  <!-- Limb 1 filling: from (50,10)=292,657.7 rightwards to (120,10)=656,657.7 along EDPVR bottom -->
+  <path d="M292,657.7 Q470,652 656,644" fill="none" stroke="#0f172a" stroke-width="3"/>
+  <!-- Limb 2 isovolumetric contraction: vertical at EDV120 from 10 (644) up to 80 -->
+  <line x1="656" y1="644" x2="656" y2="361.5" stroke="#0f172a" stroke-width="3"/>
+  <!-- Limb 3 ejection: top from (120,80..120) falling to (50,120) ESV -->
+  <path d="M656,361.5 Q660,250 620,214 Q520,168 292,192.3" fill="none" stroke="#0f172a" stroke-width="3"/>
+  <!-- Limb 4 isovolumetric relaxation: vertical at ESV50 from 120 down to 10 -->
+  <line x1="292" y1="192.3" x2="292" y2="657.7" stroke="#0f172a" stroke-width="3"/>
+
+  <!-- direction arrows -->
+  <path d="M470,650 l-13,-3 l3,9 z" fill="#0f172a"/>
+  <path d="M656,500 l-4,-13 l9,3 z" fill="#0f172a"/>
+  <path d="M470,180 l13,3 l-3,-9 z" fill="#0f172a"/>
+  <path d="M292,470 l4,13 l-9,-3 z" fill="#0f172a"/>
+
+  <!-- limb labels -->
+  <text class="sm" x="430" y="632" text-anchor="middle" font-weight="700">1  Diastolic filling</text>
+  <text class="sm" x="672" y="510" font-weight="700">2  Isovolumetric</text>
+  <text class="sm" x="672" y="528">contraction</text>
+  <text class="sm" x="540" y="245" text-anchor="middle" font-weight="700">3  Ejection</text>
+  <text class="sm" x="200" y="440" text-anchor="middle" font-weight="700" transform="rotate(-90 200 440)">4  Isovolumetric relaxation</text>
+
+  <!-- stroke work label -->
+  <text class="bb" x="474" y="420" text-anchor="middle" fill="#1d4ed8">Loop area</text>
+  <text class="sm" x="474" y="440" text-anchor="middle" fill="#1d4ed8">= stroke work (external)</text>
+
+  <!-- Corner valve-event markers -->
+  <!-- A: mitral closes (lower-left, EDV, ~10-12) -->
+  <circle cx="656" cy="644" r="5" fill="#16a34a" stroke="#fff" stroke-width="1.5"/>
+  <text class="xs" x="668" y="638" fill="#166534" font-weight="700">Mitral closes</text>
+  <text class="xs" x="668" y="654" fill="#166534">EDV 120 mL</text>
+  <!-- B: aortic opens (upper-left of rise, EDV, 80) -->
+  <circle cx="656" cy="361.5" r="5" fill="#d97706" stroke="#fff" stroke-width="1.5"/>
+  <text class="xs" x="668" y="366" fill="#a16207" font-weight="700">Aortic opens</text>
+  <!-- C: aortic closes (upper, ESV, 120) -->
+  <circle cx="292" cy="192.3" r="5" fill="#dc2626" stroke="#fff" stroke-width="1.5"/>
+  <text class="xs" x="304" y="184" fill="#b91c1c" font-weight="700">Aortic closes</text>
+  <text class="xs" x="304" y="200" fill="#b91c1c">ESV 50 mL, 120 mmHg</text>
+  <!-- D: mitral opens (lower, ESV, 10) -->
+  <circle cx="292" cy="657.7" r="5" fill="#2563eb" stroke="#fff" stroke-width="1.5"/>
+  <text class="xs" x="284" y="662" text-anchor="end" fill="#1d4ed8" font-weight="700">Mitral opens</text>
+
+  <!-- SV bracket (width of loop) -->
+  <line x1="292" y1="690" x2="656" y2="690" stroke="#0d9488" stroke-width="1.6"/>
+  <line x1="292" y1="684" x2="292" y2="696" stroke="#0d9488" stroke-width="1.6"/>
+  <line x1="656" y1="684" x2="656" y2="696" stroke="#0d9488" stroke-width="1.6"/>
+  <text class="xs" x="474" y="704" text-anchor="middle" fill="#0d9488" font-weight="700">SV = EDV - ESV = 70 mL</text>
+
+  <!-- ============================================================ -->
+  <!-- RIGHT COLUMN: three intervention insets + key figures        -->
+  <!-- ============================================================ -->
+
+  <!-- Intervention inset helper geometry: mini plot box x 40-140 over px .. ; reuse compact frames -->
+
+  <!-- PRELOAD -->
+  <rect x="862" y="104" width="388" height="182" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <path d="M862,116 A12,12 0 0 1 874,104 L1238,104 A12,12 0 0 1 1250,116 L1250,142 L862,142 Z" fill="#16a34a"/>
+  <text class="ph" x="878" y="132" style="font-size:17px">Increased PRELOAD</text>
+  <!-- mini axes -->
+  <line x1="905" y1="262" x2="1075" y2="262" stroke="#94a3b8" stroke-width="1.4"/>
+  <line x1="905" y1="262" x2="905" y2="158" stroke="#94a3b8" stroke-width="1.4"/>
+  <!-- baseline loop (grey) -->
+  <path d="M985,255 L985,205 L950,180 L950,255 Z" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+  <!-- shifted loop: widens rightward, EDV up -->
+  <path d="M1035,250 L1035,198 L950,170 L950,250 Z" fill="#bbf7d0" fill-opacity="0.5" stroke="#166534" stroke-width="2"/>
+  <text class="xs" x="1090" y="176" fill="#166534" font-weight="700">EDV up to</text>
+  <text class="xs" x="1090" y="192" fill="#166534">140-160 mL</text>
+  <text class="xs" x="1090" y="214" fill="#166534" font-weight="700">SV increased</text>
+  <text class="xs" x="1090" y="230" fill="#166534">(loop widens)</text>
+  <text class="xs" x="1090" y="252" fill="#5b6b7f">LVEDP rises</text>
+
+  <!-- AFTERLOAD -->
+  <rect x="862" y="298" width="388" height="182" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <path d="M862,310 A12,12 0 0 1 874,298 L1238,298 A12,12 0 0 1 1250,310 L1250,336 L862,336 Z" fill="#d97706"/>
+  <text class="ph" x="878" y="326" style="font-size:17px">Increased AFTERLOAD</text>
+  <line x1="905" y1="456" x2="1075" y2="456" stroke="#94a3b8" stroke-width="1.4"/>
+  <line x1="905" y1="456" x2="905" y2="352" stroke="#94a3b8" stroke-width="1.4"/>
+  <!-- baseline loop -->
+  <path d="M1000,450 L1000,410 L955,388 L955,450 Z" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+  <!-- taller, narrower: ESV up, peak higher -->
+  <path d="M1000,450 L1000,362 L975,358 L975,450 Z" fill="#fde68a" fill-opacity="0.55" stroke="#a16207" stroke-width="2"/>
+  <text class="xs" x="1090" y="372" fill="#a16207" font-weight="700">Taller, thinner</text>
+  <text class="xs" x="1090" y="388" fill="#a16207">peak BP ~140</text>
+  <text class="xs" x="1090" y="410" fill="#a16207" font-weight="700">ESV up 70-80 mL</text>
+  <text class="xs" x="1090" y="432" fill="#b91c1c" font-weight="700">SV reduced</text>
+
+  <!-- CONTRACTILITY -->
+  <rect x="862" y="492" width="388" height="182" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <path d="M862,504 A12,12 0 0 1 874,492 L1238,492 A12,12 0 0 1 1250,504 L1250,530 L862,530 Z" fill="#0d9488"/>
+  <text class="ph" x="878" y="520" style="font-size:17px">Increased CONTRACTILITY</text>
+  <line x1="905" y1="650" x2="1075" y2="650" stroke="#94a3b8" stroke-width="1.4"/>
+  <line x1="905" y1="650" x2="905" y2="546" stroke="#94a3b8" stroke-width="1.4"/>
+  <!-- baseline ESPVR (grey) + loop -->
+  <line x1="945" y1="650" x2="1010" y2="560" stroke="#94a3b8" stroke-width="1.4"/>
+  <path d="M1000,644 L1000,600 L965,585 L965,644 Z" fill="none" stroke="#94a3b8" stroke-width="1.6"/>
+  <!-- steeper ESPVR + leftshifted loop, ESV down -->
+  <line x1="935" y1="650" x2="985" y2="548" stroke="#0d9488" stroke-width="2"/>
+  <path d="M1000,640 L1000,592 L945,566 L945,640 Z" fill="#99f6e4" fill-opacity="0.5" stroke="#0d9488" stroke-width="2"/>
+  <text class="xs" x="1090" y="560" fill="#0d9488" font-weight="700">ESPVR steeper</text>
+  <text class="xs" x="1090" y="582" fill="#0d9488" font-weight="700">ESV down 30-40 mL</text>
+  <text class="xs" x="1090" y="604" fill="#0d9488">EDV slightly lower</text>
+  <text class="xs" x="1090" y="626" fill="#166534" font-weight="700">SV increased</text>
+
+  <!-- KEY FIGURES panel -->
+  <rect x="862" y="686" width="388" height="176" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.6"/>
+  <path d="M862,698 A12,12 0 0 1 874,686 L1238,686 A12,12 0 0 1 1250,698 L1250,724 L862,724 Z" fill="#334155"/>
+  <text class="ph" x="878" y="714" style="font-size:17px">Key figures</text>
+  <g class="b" font-size="14.5">
+    <text x="878" y="746">EDV ~120 mL   ·   ESV ~50 mL</text>
+    <text x="878" y="770">SV ~70 mL   ·   EF ~58% (70/120)</text>
+    <text x="878" y="794">LVEDP ~10-12 mmHg (mitral events)</text>
+    <text x="878" y="818">Aortic opens 80, closes 120 mmHg</text>
+    <text x="878" y="842">EF less than 45% = systolic failure</text>
+  </g>
+
+  <text class="foot" x="34" y="884">FRCA Final · Applied Cardiovascular · verify figures against a primary source</text>
+</svg>

@@ -1,0 +1,191 @@
+<svg viewBox="0 0 1200 880" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#1a2332; }
+    .title{ font-size:32px; font-weight:700; fill:#ffffff; }
+    .sub{ font-size:16px; font-weight:400; fill:#e6eefc; }
+    .ph{ font-size:22px; font-weight:700; fill:#ffffff; }
+    .h{ font-size:18px; font-weight:700; }
+    .b{ font-size:16px; font-weight:400; fill:#33424f; }
+    .bb{ font-size:16.5px; font-weight:700; }
+    .sm{ font-size:14px; font-weight:400; fill:#5b6b7f; }
+    .ax{ font-size:15px; font-weight:700; fill:#334155; }
+    .foot{ font-size:13px; fill:#8a97a6; }
+  </style>
+
+  <!-- Outer card -->
+  <rect x="6" y="6" width="1188" height="868" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- Title band -->
+  <path d="M6,24 A18,18 0 0 1 24,6 L1176,6 A18,18 0 0 1 1194,24 L1194,92 L6,92 Z" fill="#334155"/>
+  <text class="title" x="34" y="46">The Frank-Starling relationship</text>
+  <text class="sub" x="34" y="74">Stroke volume rises with preload; contractility shifts the whole curve family up or down</text>
+
+  <!-- ================= LEFT: CHART PANEL ================= -->
+  <rect x="30" y="108" width="770" height="612" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.6"/>
+  <path d="M30,122 A14,14 0 0 1 44,108 L786,108 A14,14 0 0 1 800,122 L800,150 L30,150 Z" fill="#334155"/>
+  <text class="ph" x="50" y="138" font-size="18px">Frank-Starling curve family</text>
+
+  <!-- Plot geometry: x-axis 0-20 mmHg maps 150..730 ; y-axis 0-100 mL maps 660..190 -->
+  <!-- Axes -->
+  <line x1="150" y1="660" x2="750" y2="660" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="150" y1="660" x2="150" y2="185" stroke="#94a3b8" stroke-width="2"/>
+
+  <!-- Y gridlines / ticks: SV 0,25,50,70,75,85,100 -> y = 660 - SV*4.7 -->
+  <g stroke="#e6ecf3" stroke-width="1">
+    <line x1="150" y1="542.5" x2="750" y2="542.5"/>
+    <line x1="150" y1="425" x2="750" y2="425"/>
+    <line x1="150" y1="307.5" x2="750" y2="307.5"/>
+    <line x1="150" y1="190" x2="750" y2="190"/>
+  </g>
+  <g class="sm" text-anchor="end">
+    <text x="142" y="665">0</text>
+    <text x="142" y="547.5">25</text>
+    <text x="142" y="430">50</text>
+    <text x="142" y="312.5">75</text>
+    <text x="142" y="195">100</text>
+  </g>
+  <!-- Y axis label -->
+  <text class="ax" x="66" y="430" transform="rotate(-90 66 430)" text-anchor="middle">Stroke volume (mL)</text>
+  <text class="sm" x="86" y="430" transform="rotate(-90 86 430)" text-anchor="middle">cardiac output rises in parallel</text>
+
+  <!-- X ticks: LVEDP 0,5,10,12,15,20 -> x = 150 + mmHg*30 -->
+  <g stroke="#cbd5e1" stroke-width="1.4">
+    <line x1="150" y1="660" x2="150" y2="666"/>
+    <line x1="300" y1="660" x2="300" y2="666"/>
+    <line x1="450" y1="660" x2="450" y2="666"/>
+    <line x1="600" y1="660" x2="600" y2="666"/>
+    <line x1="750" y1="660" x2="750" y2="666"/>
+  </g>
+  <g class="sm" text-anchor="middle">
+    <text x="150" y="682">0</text>
+    <text x="300" y="682">5</text>
+    <text x="450" y="682">10</text>
+    <text x="600" y="682">15</text>
+    <text x="750" y="682">20</text>
+  </g>
+  <text class="ax" x="450" y="702" text-anchor="middle">LV end-diastolic pressure (mmHg)  ~  preload (LVEDV, mL)</text>
+
+  <!-- ===== POSITIVE INOTROPY CURVE (dashed, upper-left) ===== -->
+  <!-- rises steeply, plateau ~100 mL at 20 mmHg -->
+  <path d="M150,660 C186,470 240,300 300,265 C384,222 540,205 750,190"
+        fill="none" stroke="#16a34a" stroke-width="3.4" stroke-dasharray="9 6" stroke-linecap="round"/>
+
+  <!-- ===== NORMAL CURVE (solid, middle) ===== -->
+  <!-- steep 0-5, plateau from ~10-12; SV ~72 at 10 mmHg, ~85 at 20 -->
+  <path d="M150,660 C192,505 258,360 300,330 C396,300 560,290 750,260"
+        fill="none" stroke="#2563eb" stroke-width="3.8" stroke-linecap="round"/>
+
+  <!-- ===== NEGATIVE INOTROPY CURVE (dash-dot, lower-right) ===== -->
+  <!-- ~50 mL at 10 mmHg, ~65 at 20 mmHg -->
+  <path d="M150,660 C210,585 300,470 360,447 C480,415 620,405 750,355"
+        fill="none" stroke="#dc2626" stroke-width="3.4" stroke-dasharray="12 5 3 5" stroke-linecap="round"/>
+
+  <!-- Normal resting operating point on middle curve: 10 mmHg (x=450), SV ~72 mL (y=660-72*4.7=321.6) -->
+  <circle cx="450" cy="322" r="7" fill="#1a2332" stroke="#ffffff" stroke-width="2"/>
+  <line x1="450" y1="322" x2="450" y2="660" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <line x1="150" y1="322" x2="450" y2="322" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <rect x="360" y="248" width="196" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text class="bb" x="372" y="270" font-size="14px">Normal operating point</text>
+  <text class="sm" x="372" y="290">LVEDP 10-12 mmHg, SV ~70 mL</text>
+
+  <!-- Curve labels -->
+  <rect x="470" y="196" width="272" height="48" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.3"/>
+  <text class="bb" x="482" y="216" fill="#16a34a" font-size="15px">Increased contractility</text>
+  <text class="sm" x="482" y="236" fill="#166534">sympathetic / catecholamines</text>
+
+  <text class="bb" x="656" y="248" fill="#2563eb" font-size="15px">Normal</text>
+
+  <text class="bb" x="606" y="440" fill="#dc2626" font-size="15px">Reduced contractility</text>
+  <text class="sm" x="606" y="458" fill="#b91c1c">heart failure / negative inotropes</text>
+
+  <!-- Starling arrow: moving UP a curve = increased preload -->
+  <path d="M230,600 Q250,470 292,350" fill="none" stroke="#7c3aed" stroke-width="2.4" marker-end="url(#arrowP)"/>
+  <rect x="196" y="606" width="238" height="40" rx="7" fill="#f5f0ff" stroke="#ddd0f7" stroke-width="1.2"/>
+  <text class="sm" x="206" y="623" fill="#6d28d9" font-weight="700">Along a curve = increased preload</text>
+  <text class="sm" x="206" y="640" fill="#6d28d9">(Starling: more filling, more SV)</text>
+
+  <!-- Contractility arrow: shift between curves -->
+  <path d="M520,415 L520,300" fill="none" stroke="#0d9488" stroke-width="2.4" marker-end="url(#arrowT)"/>
+  <path d="M520,300 L520,415" fill="none" stroke="#0d9488" stroke-width="2.4" marker-end="url(#arrowT)"/>
+  <rect x="532" y="316" width="66" height="86" rx="7" fill="#ecfeff" stroke="#a5f0ea" stroke-width="1.2"/>
+  <text class="sm" x="565" y="352" fill="#0f766e" font-weight="700" text-anchor="middle">shift</text>
+  <text class="sm" x="565" y="370" fill="#0f766e" text-anchor="middle">between</text>
+  <text class="sm" x="565" y="388" fill="#0f766e" text-anchor="middle">curves =</text>
+  <text class="sm" x="565" y="406" fill="#0f766e" text-anchor="middle">contractility</text>
+
+  <!-- No descending limb note -->
+  <rect x="470" y="590" width="316" height="58" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.4"/>
+  <text class="bb" x="482" y="612" fill="#a16207" font-size="14px">No descending limb in the intact heart</text>
+  <text class="sm" x="482" y="632" fill="#a16207">falling limb only in decompensated failure, when</text>
+  <text class="sm" x="482" y="648" fill="#a16207">sarcomeres overstretch (LVEDV &gt; ~140-160 mL)</text>
+
+  <defs>
+    <marker id="arrowP" markerWidth="9" markerHeight="9" refX="6" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 Z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arrowT" markerWidth="9" markerHeight="9" refX="6" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 Z" fill="#0d9488"/>
+    </marker>
+  </defs>
+
+  <!-- ================= RIGHT COLUMN ================= -->
+
+  <!-- Cellular basis panel -->
+  <rect x="820" y="108" width="350" height="322" rx="14" fill="#f7faff" stroke="#cfe0f5" stroke-width="1.6"/>
+  <path d="M820,122 A14,14 0 0 1 834,108 L1156,108 A14,14 0 0 1 1170,122 L1170,150 L820,150 Z" fill="#2563eb"/>
+  <text class="ph" x="840" y="138" font-size="18px">Cellular basis: length-tension</text>
+
+  <text class="b" x="840" y="180">Preload stretches cardiac sarcomeres.</text>
+  <text class="b" x="840" y="204">Force depends on actin-myosin overlap.</text>
+
+  <!-- mini length-tension curve -->
+  <rect x="840" y="222" width="310" height="118" rx="8" fill="#ffffff" stroke="#d3e2f7" stroke-width="1.3"/>
+  <line x1="864" y1="322" x2="1132" y2="322" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="864" y1="322" x2="864" y2="238" stroke="#94a3b8" stroke-width="1.5"/>
+  <path d="M864,318 C920,300 968,246 1000,246 C1050,246 1096,312 1132,320"
+        fill="none" stroke="#2563eb" stroke-width="2.6"/>
+  <line x1="1000" y1="246" x2="1000" y2="322" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <circle cx="1000" cy="246" r="4.5" fill="#16a34a"/>
+  <text class="sm" x="1000" y="338" text-anchor="middle" fill="#166534" font-weight="700">2.2 um</text>
+  <text class="sm" x="874" y="338">1.9</text>
+  <text class="sm" x="1126" y="338" text-anchor="end">3.6</text>
+  <text class="sm" x="852" y="242" text-anchor="end" transform="rotate(-90 852 280)"> </text>
+
+  <text class="bb" x="840" y="372" font-size="15px" fill="#1d4ed8">Optimal sarcomere length ~2.2 um</text>
+  <text class="sm" x="840" y="394">maximal crossbridge formation (~10-12 mmHg)</text>
+  <text class="sm" x="840" y="414">Zero active tension at 3.6 um (no overlap)</text>
+
+  <!-- KEY FIGURES panel (mandatory) -->
+  <rect x="820" y="446" width="350" height="374" rx="14" fill="#fffdf8" stroke="#f0dcb8" stroke-width="1.8"/>
+  <path d="M820,460 A14,14 0 0 1 834,446 L1156,446 A14,14 0 0 1 1170,460 L1170,488 L820,488 Z" fill="#d97706"/>
+  <text class="ph" x="840" y="476" font-size="18px">Key figures</text>
+
+  <g>
+    <text class="b" x="840" y="516">Optimal sarcomere length</text>
+    <text class="bb" x="1150" y="516" text-anchor="end" font-size="14.5px">~2.2 um</text>
+    <text class="b" x="840" y="542">Zero-tension sarcomere length</text>
+    <text class="bb" x="1150" y="542" text-anchor="end" font-size="14.5px">3.6 um</text>
+    <text class="b" x="840" y="568">Normal operating LVEDP</text>
+    <text class="bb" x="1150" y="568" text-anchor="end" font-size="14.5px">~10-12 mmHg</text>
+    <text class="b" x="840" y="594">Normal LVEDV</text>
+    <text class="bb" x="1150" y="594" text-anchor="end" font-size="14.5px">120 mL</text>
+    <text class="b" x="840" y="620">Normal resting stroke volume</text>
+    <text class="bb" x="1150" y="620" text-anchor="end" font-size="14.5px">70 mL</text>
+    <text class="b" x="840" y="646">Resting heart rate</text>
+    <text class="bb" x="1150" y="646" text-anchor="end" font-size="14.5px">75 bpm</text>
+    <text class="b" x="840" y="672">Resting cardiac output</text>
+    <text class="bb" x="1150" y="672" text-anchor="end" font-size="14.5px">5.25 L/min</text>
+  </g>
+
+  <line x1="840" y1="688" x2="1150" y2="688" stroke="#eadfc8" stroke-width="1.3"/>
+  <text class="sm" x="840" y="712" fill="#7a6a55" font-weight="700">Curve read-offs (LVEDP)</text>
+  <g class="sm" fill="#7a6a55">
+    <text x="840" y="734">Normal SV: ~70-75 mL (10 mmHg); ~85 mL (20 mmHg)</text>
+    <text x="840" y="756">Positive inotropy SV: ~100 mL (20 mmHg)</text>
+    <text x="840" y="778">Negative inotropy SV: ~50 mL (10); ~65 mL (20 mmHg)</text>
+    <text x="840" y="800">Descending limb only if LVEDV &gt; ~140-160 mL</text>
+  </g>
+
+  <!-- Footer -->
+  <text class="foot" x="34" y="850">FRCA Final · Applied Cardiovascular · verify figures against a primary source</text>
+</svg>

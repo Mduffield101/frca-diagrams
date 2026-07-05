@@ -1,0 +1,149 @@
+<svg viewBox="0 0 1280 900" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    text { font-family:'Helvetica Neue',Helvetica,Arial,sans-serif; fill:#1a2332; }
+    .title{ font-size:32px; font-weight:700; fill:#ffffff; }
+    .sub{ font-size:16px; font-weight:400; fill:#e6eefc; }
+    .ph{ font-size:22px; font-weight:700; fill:#ffffff; }
+    .psub{ font-size:15px; font-weight:400; }
+    .h{ font-size:18px; font-weight:700; }
+    .b{ font-size:16px; font-weight:400; fill:#33424f; }
+    .bb{ font-size:16.5px; font-weight:700; }
+    .sm{ font-size:14px; font-weight:400; fill:#5b6b7f; }
+    .tag{ font-size:13px; font-weight:700; }
+    .foot{ font-size:13px; fill:#8a97a6; }
+  </style>
+
+  <rect x="6" y="6" width="1268" height="888" rx="18" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <path d="M6,24 A18,18 0 0 1 24,6 L1256,6 A18,18 0 0 1 1274,24 L1274,92 L6,92 Z" fill="#334155"/>
+  <text class="title" x="34" y="46">Cardiovascular reflexes</text>
+  <text class="sub" x="34" y="74">Reflex arcs for short-term blood pressure control: receptor to afferent to medulla to efferent to effect</text>
+
+  <!-- ===================== BARORECEPTOR REFLEX (main arc) ===================== -->
+  <rect x="30" y="104" width="820" height="560" rx="14" fill="#f7faff" stroke="#cfe0f5" stroke-width="1.8"/>
+  <path d="M30,118 A14,14 0 0 1 44,104 L836,104 A14,14 0 0 1 850,118 L850,150 L30,150 Z" fill="#2563eb"/>
+  <text class="ph" x="50" y="138">BARORECEPTOR REFLEX  (primary, negative feedback)</text>
+
+  <!-- Limb tags down the left margin -->
+  <text class="tag" x="50" y="180" fill="#0d9488">RECEPTORS</text>
+  <text class="tag" x="50" y="278" fill="#d97706">AFFERENT LIMB</text>
+  <text class="tag" x="50" y="376" fill="#334155">CENTRE</text>
+  <text class="tag" x="50" y="486" fill="#2563eb">EFFERENT LIMB</text>
+  <text class="tag" x="50" y="590" fill="#166534">EFFECT</text>
+
+  <!-- Receptor boxes -->
+  <rect x="185" y="162" width="300" height="66" rx="9" fill="#ccfbf1" stroke="#5eead4" stroke-width="1.5"/>
+  <text class="bb" x="200" y="188" fill="#0f766e">Carotid sinus</text>
+  <text class="sm" x="200" y="210">dilatation at bifurcation of carotid artery</text>
+  <rect x="505" y="162" width="330" height="66" rx="9" fill="#e6faf6" stroke="#99f0e0" stroke-width="1.5"/>
+  <text class="bb" x="520" y="188" fill="#0f766e">Aortic arch</text>
+  <text class="sm" x="520" y="210">of lesser importance</text>
+
+  <!-- arrows receptor -> afferent -->
+  <line x1="335" y1="228" x2="335" y2="256" stroke="#0d9488" stroke-width="2.2" marker-end="url(#tealArrow)"/>
+  <line x1="670" y1="228" x2="670" y2="256" stroke="#0d9488" stroke-width="2.2" marker-end="url(#tealArrow)"/>
+
+  <!-- Afferent boxes -->
+  <rect x="185" y="258" width="300" height="60" rx="9" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+  <text class="b" x="200" y="282" fill="#92400e" font-weight="700">Glossopharyngeal (CN IX)</text>
+  <text class="sm" x="200" y="304" fill="#a16207">also called Hering nerve</text>
+  <rect x="505" y="258" width="330" height="60" rx="9" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+  <text class="b" x="520" y="282" fill="#92400e" font-weight="700">Vagus (CN X)</text>
+  <text class="sm" x="520" y="304" fill="#a16207">from aortic arch</text>
+
+  <!-- arrows afferent -> centre -->
+  <line x1="335" y1="318" x2="450" y2="350" stroke="#d97706" stroke-width="2.2" marker-end="url(#amberArrow)"/>
+  <line x1="670" y1="318" x2="560" y2="350" stroke="#d97706" stroke-width="2.2" marker-end="url(#amberArrow)"/>
+
+  <!-- Integrating centre -->
+  <rect x="185" y="352" width="650" height="94" rx="10" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.6"/>
+  <text class="bb" x="204" y="378" fill="#334155">Medulla oblongata: nucleus tractus solitarius + vasomotor centre</text>
+  <rect x="204" y="392" width="300" height="42" rx="7" fill="#fecaca" stroke="#f5a3a3" stroke-width="1.3"/>
+  <text class="sm" x="216" y="410" fill="#b91c1c" font-weight="700">Vasoconstrictor (pressor) area</text>
+  <text class="sm" x="216" y="428" fill="#b91c1c">raises sympathetic outflow</text>
+  <rect x="520" y="392" width="300" height="42" rx="7" fill="#bbf7d0" stroke="#86e0a3" stroke-width="1.3"/>
+  <text class="sm" x="532" y="410" fill="#166534" font-weight="700">Vasodilator (depressor) area</text>
+  <text class="sm" x="532" y="428" fill="#166534">inhibits sympathetic outflow</text>
+
+  <!-- Two mirror response loops -->
+  <line x1="354" y1="446" x2="354" y2="472" stroke="#dc2626" stroke-width="2.2" marker-end="url(#redArrow)"/>
+  <line x1="670" y1="446" x2="670" y2="472" stroke="#16a34a" stroke-width="2.2" marker-end="url(#greenArrow)"/>
+
+  <!-- Efferent / loop boxes -->
+  <rect x="185" y="474" width="300" height="98" rx="9" fill="#fff1f2" stroke="#fecaca" stroke-width="1.5"/>
+  <text class="b" x="200" y="497" fill="#b91c1c" font-weight="700">LOOP B: MAP falls</text>
+  <text class="sm" x="200" y="519">Less baroreceptor firing</text>
+  <text class="sm" x="200" y="539">Vasoconstrictor area: sympathetic up</text>
+  <text class="sm" x="200" y="559">Vasoconstriction, HR up, contractility up</text>
+
+  <rect x="505" y="474" width="330" height="98" rx="9" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+  <text class="b" x="520" y="497" fill="#166534" font-weight="700">LOOP A: MAP rises</text>
+  <text class="sm" x="520" y="519">More baroreceptor firing</text>
+  <text class="sm" x="520" y="539">Vasodilator area: sympathetic inhibited</text>
+  <text class="sm" x="520" y="559">Vasodilatation, HR down, contractility down</text>
+
+  <!-- arrows loop -> effect -->
+  <line x1="335" y1="572" x2="410" y2="600" stroke="#334155" stroke-width="2.2" marker-end="url(#slateArrow)"/>
+  <line x1="670" y1="572" x2="600" y2="600" stroke="#334155" stroke-width="2.2" marker-end="url(#slateArrow)"/>
+
+  <!-- Effect box: negative feedback -->
+  <rect x="185" y="602" width="650" height="50" rx="9" fill="#dbeafe" stroke="#93c5fd" stroke-width="1.6"/>
+  <text class="bb" x="204" y="626" fill="#1d4ed8">MAP returns to normal  (negative feedback)</text>
+  <text class="sm" x="204" y="644">Sensitive 80 to 150 mmHg. A (myelinated) fibres fire at lower pressure; C (unmyelinated) at higher.</text>
+
+  <!-- ===================== BAINBRIDGE REFLEX ===================== -->
+  <rect x="866" y="104" width="384" height="270" rx="14" fill="#fffdf8" stroke="#f0dcb8" stroke-width="1.8"/>
+  <path d="M866,118 A14,14 0 0 1 880,104 L1236,104 A14,14 0 0 1 1250,118 L1250,150 L866,150 Z" fill="#d97706"/>
+  <text class="ph" x="884" y="138">BAINBRIDGE REFLEX</text>
+
+  <text class="sm" x="884" y="176" fill="#a16207" font-weight="700">AFFERENT</text>
+  <text class="b" x="884" y="200">Low-pressure mechanoreceptors:</text>
+  <text class="b" x="884" y="222">great veins + right atrial wall at</text>
+  <text class="b" x="884" y="244">SVC / IVC junction; vagus (CN X)</text>
+  <text class="sm" x="884" y="270" fill="#a16207" font-weight="700">STIMULUS</text>
+  <text class="b" x="884" y="294">Raised CVP + right atrial distension</text>
+  <text class="sm" x="884" y="320" fill="#334155" font-weight="700">EFFERENT</text>
+  <text class="b" x="884" y="344">Sympathetic to sinoatrial node only</text>
+  <rect x="884" y="352" width="348" height="0" fill="none"/>
+  <text class="bb" x="884" y="368" fill="#b45309">EFFECT: isolated tachycardia</text>
+
+  <!-- ===================== CUSHING REFLEX ===================== -->
+  <rect x="866" y="392" width="384" height="272" rx="14" fill="#fff5f5" stroke="#fbcaca" stroke-width="1.8"/>
+  <path d="M866,406 A14,14 0 0 1 880,392 L1236,392 A14,14 0 0 1 1250,406 L1250,438 L866,438 Z" fill="#dc2626"/>
+  <text class="ph" x="884" y="426">CUSHING REFLEX</text>
+
+  <text class="sm" x="884" y="464" fill="#b91c1c" font-weight="700">AFFERENT STIMULUS</text>
+  <text class="b" x="884" y="488">Brainstem ischaemia (e.g. raised ICP)</text>
+  <text class="sm" x="884" y="514" fill="#b91c1c" font-weight="700">CENTRE</text>
+  <text class="b" x="884" y="538">Massive rise in sympathetic outflow</text>
+  <text class="sm" x="884" y="564" fill="#b91c1c" font-weight="700">EFFERENT</text>
+  <text class="b" x="884" y="588">Vasoconstriction raises MAP; baro-</text>
+  <text class="b" x="884" y="610">receptors then slow HR (vagal)</text>
+  <text class="bb" x="884" y="640" fill="#b91c1c">Triad: hypertension, bradycardia,</text>
+  <text class="bb" x="884" y="660" fill="#b91c1c">irregular respiration</text>
+
+  <!-- ===================== KEY FIGURES PANEL ===================== -->
+  <rect x="30" y="678" width="1220" height="180" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.8"/>
+  <path d="M30,692 A14,14 0 0 1 44,678 L1236,678 A14,14 0 0 1 1250,692 L1250,724 L30,724 Z" fill="#334155"/>
+  <text class="ph" x="50" y="712">Key figures</text>
+
+  <text class="b" x="50" y="750"><tspan class="bb" fill="#1d4ed8">Baroreceptor range:</tspan> 80 to 150 mmHg</text>
+  <text class="b" x="50" y="778"><tspan class="bb" fill="#1d4ed8">Afferents:</tspan> carotid sinus = CN IX (Hering); aortic arch = CN X (vagus)</text>
+  <text class="b" x="50" y="806"><tspan class="bb" fill="#1d4ed8">Fibre types:</tspan> A myelinated (lower pressure), C unmyelinated (higher pressure)</text>
+  <text class="b" x="50" y="834"><tspan class="bb" fill="#1d4ed8">Centre:</tspan> medulla oblongata, nucleus tractus solitarius + vasomotor centre</text>
+
+  <text class="b" x="660" y="750"><tspan class="bb" fill="#b45309">Bainbridge:</tspan> raised CVP to isolated tachycardia (SA node only)</text>
+  <text class="b" x="660" y="778"><tspan class="bb" fill="#b91c1c">Cushing:</tspan> triad = hypertension, bradycardia, irregular respiration</text>
+  <text class="b" x="660" y="806"><tspan class="bb" fill="#b91c1c">Cushing purpose:</tspan> maintain cerebral perfusion pressure</text>
+  <text class="b" x="660" y="834"><tspan class="bb" fill="#0f766e">Chemoreceptors:</tspan> carotid + aortic bodies; MAP &lt; 60 mmHg; minor BP role</text>
+
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="tealArrow" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#0d9488"/></marker>
+    <marker id="amberArrow" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#d97706"/></marker>
+    <marker id="redArrow" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#dc2626"/></marker>
+    <marker id="greenArrow" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#16a34a"/></marker>
+    <marker id="slateArrow" markerWidth="9" markerHeight="9" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#334155"/></marker>
+  </defs>
+
+  <text class="foot" x="34" y="884">FRCA Final · Applied Cardiovascular · verify figures against a primary source</text>
+</svg>
